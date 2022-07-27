@@ -4,7 +4,7 @@
 les menus optionnels, par exemple :<br>
 <br>
 	`<!-- ajout cricri enlève balisages -->`<br>
-	`<renderingProperty attr="balisage" name="cacher balisages" description="cacher balisages" type="boolean" possibleValues="" category="hide"/>`
+	`<renderingProperty attr="balisage" name="cacher balisages" description="cacher balisages" type="boolean" possibleValues="" category="hide"/>`<br>
 <br>
 ou "balisage" devra être appelé à chaque fois que l'on voudra que le(s) éléments qui suivent soient masqués<br>
 ce "switch" apparaitra dans le menu "hide" des options du style.<br>
