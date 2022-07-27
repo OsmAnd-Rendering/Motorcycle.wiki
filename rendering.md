@@ -27,3 +27,13 @@ il défini le contenu du bloc "Type de route" dans les "Détails" du calcul d'it
 ## 	`<renderingAttribute name="routeInfo_tracktype">`
 défini le contenu du bloc "Dureté de la surface" dans les "Détails" du calcul d'itinéraire<br>
 pas de limitations, vous pouvez l'organiser/nommer comme vous voulez<br>
+<br>
+## order
+
+## text
+
+## point
+
+## polygon
+
+## line
