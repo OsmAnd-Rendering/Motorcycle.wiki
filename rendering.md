@@ -39,8 +39,8 @@ voir mes commentaires dans le fichier pour le "text on path"<br>
 tout ce qui concerne les textes affichés dans le style, peu importe l'élément<br>
 <b>ATTENTION</b> l'ordre est inversé par rapport au paragraphe "order", plus le chiffre est petit plus le texte est prioritaire à l'affichage<br>
 il peut même selon les paramètres rester au dessus des autres et les masquer<br>
-je n'ai pas réussi à vraiment comprendre l'incidence des ces paramètres intersectionMargin intersectionSizeFactor intersectsWith<br>
-le textMinDistance permet de gérer le nombre de texte de même type affichés (le long d'une rivière par exemple), plus il est petit (en pixel ?) plus il y à de texte affichés<br>
+je n'ai pas réussi à vraiment comprendre l'incidence des ces paramètres <b>intersectionMargin intersectionSizeFactor intersectsWith</b><br>
+le <b>textMinDistance</b> permet de gérer le nombre de texte de même type affichés (le long d'une rivière par exemple), plus il est petit (en pixel ?) plus il y à de texte affichés<br>
 
 ## point
 
