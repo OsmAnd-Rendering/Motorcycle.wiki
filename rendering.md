@@ -41,8 +41,11 @@ tout ce qui concerne les textes affichés dans le style, peu importe l'élément
 il peut même selon les paramètres rester au dessus des autres et les masquer<br>
 je n'ai pas réussi à vraiment comprendre l'incidence des ces paramètres <b>intersectionMargin intersectionSizeFactor intersectsWith</b><br>
 le <b>textMinDistance</b> permet de gérer le nombre de texte de même type affichés (le long d'une rivière par exemple), plus il est petit (en pixel ?) plus il y à de texte affichés<br>
+c'est ici que se gère les icones le long des balisages par exemple ou les ref des routes<br>
 
 ## point
+<b>ATTENTION</b> l'ordre est inversé par rapport au paragraphe "order", plus le chiffre est petit plus le point (l'icone) est prioritaire à l'affichage<br>
+<b>iconVisibleSize</b> ne semble pas fonctionner<br>
 
 ## polygon
 
