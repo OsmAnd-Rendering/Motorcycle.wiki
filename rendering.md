@@ -48,5 +48,7 @@ c'est ici que se gère les icones le long des balisages par exemple ou les ref d
 <b>iconVisibleSize</b> ne semble pas fonctionner<br>
 
 ## polygon
+rien de particulier si vous avez bien gérer vos "order" (polygon en line ou point au centre du polygon)<br>
 
 ## line
+rien de particulier si vous avez bien gérer vos "order" (polygon en line)<br>
