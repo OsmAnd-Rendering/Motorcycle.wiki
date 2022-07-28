@@ -6,7 +6,12 @@ les menus optionnels, par exemple :
 	`<!-- ajout cricri enlève balisages -->`
 	`<renderingProperty attr="balisage" name="cacher balisages" description="cacher balisages" type="boolean" possibleValues="" category="hide"/>`
 
-ou "balisage" devra être appelé à chaque fois que l'on voudra que le(s) éléments qui suivent soient masqués<br>
+ou "balisage" devra être appelé à chaque fois que l'on voudra que le(s) éléments qui suivent soient masqués
+
+		`<!-- balisages pedestre -->`
+		`<switch  balisage="false" >`
+			`<case minzoom="12" tag="network_iwn" value="" color="#ffddaa" shadowColor="#99ffddaa"  strokeWidth="0.1:1" />`
+
 ce "switch" apparaitra dans le menu "hide" des options du style.<br>
 <br>
 ![cacher_balisages](https://user-images.githubusercontent.com/83398215/181503324-39b36f54-30c1-4dde-b8f4-722faa6df693.png)
