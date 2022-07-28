@@ -1,22 +1,22 @@
 # rendering
 
 ## le style commence par la définition de propriété "générique"<br>
-les menus optionnels, par exemple :<br>
-<br>
-	`<!-- ajout cricri enlève balisages -->`<br>
-	`<renderingProperty attr="balisage" name="cacher balisages" description="cacher balisages" type="boolean" possibleValues="" category="hide"/>`<br>
-<br>
+les menus optionnels, par exemple :
+
+	`<!-- ajout cricri enlève balisages -->`
+	`<renderingProperty attr="balisage" name="cacher balisages" description="cacher balisages" type="boolean" possibleValues="" category="hide"/>`
+
 ou "balisage" devra être appelé à chaque fois que l'on voudra que le(s) éléments qui suivent soient masqués<br>
 ce "switch" apparaitra dans le menu "hide" des options du style.<br>
 <br>
 <br>
 ## ensuite la définition des "variables" qui pourront être réutilisées à volonté pour remplacer une valeur à condition de mettre $avant_leur_nom, <br>
-par exemple la couleur des chemins<br>
-<br>
-	`<renderingAttribute name="trackColor">`<br>
-		`<case attrColorValue="#996600"/>`<br>
-	`</renderingAttribute>`<br>
-<br>
+par exemple la couleur des chemins
+
+	`<renderingAttribute name="trackColor">`
+		`<case attrColorValue="#996600"/>`
+	`</renderingAttribute>`
+
 chaque fois que l'on voudra utiliser cette variable (ici une couleur en hexadecimal RVB) on mettra $trackcolor à la place de #RVB<br>
 l'intérêt étant de n'avoir à modifier que la variable pour que ce soit mis à jour dans tout le reste du style.
 
@@ -37,13 +37,15 @@ la valeur va de 1 à 200, 1 étant le plus en dessous de la pile lors de l'affic
 si vous ne voyez pas un élément que vous savez exister dans OpenStreetMap, commencez par vérifier s'il est bien inclus par OsmAnd dans la carte en le cherchant avec son tag osm dans ce [fichier](https://github.com/osmandapp/OsmAnd-resources/blob/master/obf_creation/rendering_types.xml)<br>
 si vous l'avez trouvé et que vous ne le voyez pas, vérifiez dans ce chapitre "order" de votre style s'il est bien traité quelque part ...<br>
 vous pouvez "tricher" (pour test par exemple) en rajoutant avant la fin du chapitre ceci qui fera apparaitre n'importe quel élément <br>
+
 	`			<case tag="" value=""/>`
 <br><br>
 il existe quelques subtilités comme obtenir (ou pas) un point depuis un polygon<br>
 convertir un polygon en line (pas de remplissage)<br>
 
 ici les polygons des parcs nationaux sans remplissage car déjà rempli par l’attribut "reserve naturelle" qui permet une transparence<br>
-leur contour devenu "line" sera utilisable dans le rendu et pour récupérer le texte à afficher via le point créer<br><br>
+leur contour devenu "line" sera utilisable dans le rendu et pour récupérer le texte à afficher via le point créer
+
 		`<case tag="boundary" value="national_park" order="2" ignorePolygonArea="true"/>`<br>
 		`<case tag="boundary" value="protected_area" order="1"  ignorePolygonArea="true"/>`<br>
 
