@@ -1,4 +1,5 @@
-les symboles visuels par dessus les sentiers pour signifier leur difficulté sont regroupés dans le fichier à partir de la ligne 3714
+# Difficulté
+les symboles visuels par dessus les sentiers pour signifier leur difficulté sont regroupés dans le fichier à partir de la ligne 3714 (dans le bloc "line")
 
 le premier bloc concerne le VTT
 
@@ -42,3 +43,55 @@ la fin du bloc (ligne 3736) gère la taille des points (strokeWidth_2) et leur e
 					`<case maxzoom="18" strokeWidth_2="11" pathEffect_2="1_60" />`
 					`<case minzoom="19" strokeWidth_2="12" pathEffect_2="1_65" />`
 				`</apply>`
+
+# Chemins
+la surface des chemins est défini à partir de la ligne 3448 du bloc "line" du fichier<br>
+j'ai retenu 5 niveaux de "qualité" (carrossabilité pour un usage moto / 4x4) et le sixième est les chemins (track) sans précisions dans osm
+
+chaque niveau regroupe les tags osm que j'ai jugés opportuns pour définir une couleur et une épaisseur aux chemins
+
+				`<!-- facile -->`
+				`<switch>`
+					`<case additional="surface=gravel" />`
+					`<case additional="surface=paved" />`
+					`<case additional="surface=asphalt" />`
+					`<case additional="surface=concrete" />`
+					`<case additional="surface=concrete:lanes" />`
+					`<case additional="surface=concrete:plates" />`
+					`<case additional="surface=paving_stones" />`
+					`<case additional="surface=sett" />`
+					`<case additional="surface=cobblestone" />`
+					`<case additional="surface=compacted" />`
+					`<case additional="surface=fine_gravel" />`
+					`<case additional="smoothness=bad" />`
+					`<case additional="smoothness=intermediate" />`
+					`<case additional="smoothness=good" />`
+					`<case additional="smoothness=excellent" />`
+					`<case additional="tracktype=grade2" />`
+					`<case additional="tracktype=grade1" />`
+					`<apply minzoom="12" color_5="$trackColor">`
+						`<case maxzoom="11" strokeWidth_5="0" /> `
+						`<case maxzoom="12" strokeWidth_5="1.4" /> `
+						`<case maxzoom="13" strokeWidth_5="1.8" />`
+						`<case maxzoom="14" strokeWidth_5="2:0.7" />`
+						`<case maxzoom="15" strokeWidth_5="1.8:1.2" />`
+						`<case maxzoom="16" strokeWidth_5="1.8:1.8" />`
+						`<case minzoom="17" strokeWidth_5="2:2" /> `
+						`<case minzoom="18" strokeWidth_5="2.2:2.2" /> `
+					`</apply >`
+					`<apply_if lessDetailed="true" color_5="#afbf9f" >`
+						`<case maxzoom="11" strokeWidth_5="0"/> `
+						`<case maxzoom="12" strokeWidth_5="1.8" /> `
+						`<case maxzoom="13" strokeWidth_5="2:0.6" /> `
+						`<case maxzoom="14" strokeWidth_5="2.2:1.2"/> `
+						`<case maxzoom="15" strokeWidth_5="2.4:2"/> `
+						`<case maxzoom="16" strokeWidth_5="2.6:2.6"/> `
+						`<case maxzoom="17" strokeWidth_5="2.8:2.8"/> `
+						`<case minzoom="18" strokeWidth_5="3:3"/> `
+						`<apply_if nightMode="true" color_5="#444400"/>`
+					`</apply_if>`
+				`</switch>`
+
+ici le bloc "facile" (très carrossable pour n'importe quel véhicule), ce sont les chemins marrons sur la carte, leur épaisseur varie en fonction du zoom pour une meilleure lisibilité et ils sont aussi utilisés dans une variante du style "lessDetailled" avec une couleur différente.
+
+Vous pouvez déplacer n'importe quel `<case additional=` dans n'importe quel bloc pour définir votre propre échelle de "praticabilité" d'un chemin.
