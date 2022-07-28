@@ -28,7 +28,9 @@ il défini le contenu du bloc "Type de route" dans les "Détails" du calcul d'it
 défini le contenu du bloc "Dureté de la surface" dans les "Détails" du calcul d'itinéraire<br>
 pas de limitations, vous pouvez l'organiser/nommer comme vous voulez<br>
 <br>
-## order
+
+# order
+
 les éléments qui ne figurent pas dans ce paragraphe ne seront pas affichés (utilisez des jokers ou des définitions vides `=""`)<br>
 la valeur va de 1 à 200, 1 étant le plus en dessous de la pile lors de l'affichage (les polygons en premier, les lignes ensuite et enfin les points)<br>
 <br>
@@ -48,7 +50,8 @@ leur contour devenu "line" sera utilisable dans le rendu et pour récupérer le 
 
 voir mes commentaires dans le fichier pour le "text on path"<br>
 
-## text
+# text
+
 tout ce qui concerne les textes affichés dans le style, peu importe l'élément<br>
 <b>ATTENTION</b> l'ordre est inversé par rapport au paragraphe "order", plus le chiffre est petit plus le texte est prioritaire à l'affichage<br>
 il peut même selon les paramètres rester au dessus des autres et les masquer<br>
@@ -71,14 +74,17 @@ par exemple les icones des parcours VTT
 avec les réglages qui gèrent la quantité de symboles affichés (textMinDistance et intersectionMargin qui repousse ou supprime les autres textes à proximité)<br>
 ici 2 réglages selon le zoom pour la quantité de symboles affichés (ces paramètres nécessitent beaucoup de tests sur différentes résolution de périphérique pour être satisfaisants)<br>
 
-## point
+# point
+
 <b>ATTENTION</b> l'ordre est inversé par rapport au paragraphe "order", plus le chiffre est petit plus le point (l'icone) est prioritaire à l'affichage<br>
 <b>iconVisibleSize</b> ne semble pas fonctionner<br>
 
 c'est ici que vous choisissez parmi les icones **imposées** par OsmAnd et disponibles [ici](https://github.com/osmandapp/OsmAnd-resources/tree/master/icons/svg)
 
-## polygon
+# polygon
+
 rien de particulier si vous avez bien géré vos "order" (polygon en line ou point au centre du polygon)<br>
 
-## line
+# line
+
 rien de particulier si vous avez bien géré vos "order" (polygon en line)<br>
