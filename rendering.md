@@ -85,7 +85,24 @@ c'est ici que vous choisissez parmi les icones **imposées** par OsmAnd et dispo
 
 # polygon
 
-rien de particulier si vous avez bien géré vos "order" (polygon en line ou point au centre du polygon)<br>
+rien de particulier si vous avez bien géré vos "order" (polygon en line ou point au centre du polygon)
+
+ici les surfaces "eau"
+
+		`<!-- water -->`
+		`<switch color="#7ad1ed">`
+			`<switch>`
+				`<case minzoom="1" tag="natural" value="coastline"/>`
+				`<case minzoom="10" tag="natural" value="water"/>`
+				`<case minzoom="10" tag="landuse" value="reservoir"/>`
+				`<case minzoom="10" tag="landuse" value="salt_pond"/>`
+				`<case minzoom="12" tag="waterway" value="riverbank"/>`
+				`<case minzoom="14" tag="landuse" value="basin"/>`
+				`<apply color_2="#90c0ff" strokeWidth_2="1:1"/>`
+			`</switch>`
+
+color est la couleur de remplissage<br>
+color_2 est la couleur du contour a laquelle vous devez impérativement associer un strokeWidth_2 pour définir son épaisseur
 
 # line
 
