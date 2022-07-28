@@ -44,7 +44,7 @@ il existe quelques subtilités comme obtenir (ou pas) un point depuis un polygon
 convertir un polygon en line (pas de remplissage)<br>
 
 ici les polygons des parcs nationaux sans remplissage car déjà rempli par l’attribut "reserve naturelle" qui permet une transparence<br>
-leur contour devenu "line" sera utilisable dans le rendu et pour récupérer le texte à afficher via le point créer
+leur contour devenu "line" sera utilisable dans le rendu et pour récupérer le texte à afficher via le point créé
 
 		`<case tag="boundary" value="national_park" order="2" ignorePolygonArea="true"/>`<br>
 		`<case tag="boundary" value="protected_area" order="1"  ignorePolygonArea="true"/>`<br>
