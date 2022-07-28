@@ -112,6 +112,36 @@ ils sont invisibles dans ma version à cause du `strokeWidth="0.1:1` il suffit d
 ils sont en surlignage bleu sur la carte avec une icone de vélo bleue dans un cercle blanc qui permet de les selectionner pour obtenir la trace.
 ![vtt](https://user-images.githubusercontent.com/83398215/181530678-81f40620-15ed-46c1-b8b1-c2b6552f779f.png)
 
+		`<!-- balisage VTT -->`
+		`<switch balisage="false">`
+			`<case minzoom="14" tag="route_mtb" value="" color="#ddddff" shadowColor="#ddddff" strokeWidth="0.1:0" cap="ROUND"/>`
+			`<case minzoom="14" tag="route" value="mtb" color="#ddddff" shadowColor="#ddddff" strokeWidth="0.1:0" cap="ROUND"/>`
+			`<apply >`
+					`<case maxzoom="13" shadowRadius="0" />`
+					`<case maxzoom="14" shadowRadius="2.5:2.5" />`
+					`<case maxzoom="15" shadowRadius="3:3" />`
+					`<case maxzoom="16" shadowRadius="3.5:3.5" />`
+					`<case maxzoom="17" shadowRadius="4:4" />`
+					`<case maxzoom="18" shadowRadius="4.5:4.5" />`
+					`<case maxzoom="19" shadowRadius="5:5" />`
+					`<case maxzoom="20" shadowRadius="5.5:5.5" />`
+					`<case minzoom="21" shadowRadius="6:6" />`
+				`<apply_if noPolygons="true" color="#000000" strokeWidth="0.1:0" shadowColor="#50eeddff"/>`
+				`<apply_if nightMode="true" color="#00000" strokeWidth="0.1:0" shadowRadius="0" shadowColor="#002060"/>`
+				`<apply_if lessDetailed="true" strokeWidth="0" />`
+				`<!-- enlève balisage sous tag mtb:scale -->`
+				`<apply_if >`
+					`<case additional="mtb:scale=0" strokeWidth="0"/>`
+					`<case additional="mtb:scale=1" strokeWidth="0"/>`
+					`<case additional="mtb:scale=2" strokeWidth="0"/>`
+					`<case additional="mtb:scale=3" strokeWidth="0"/>`
+					`<case additional="mtb:scale=4" strokeWidth="0"/>`
+					`<case additional="mtb:scale=5" strokeWidth="0"/>`
+					`<case additional="mtb:scale=6" strokeWidth="0"/>`
+				`</apply_if>`
+			`</apply>`
+		`</switch>`
+
 ### Pedestre
 toutes les catégories sont représentées (même le simple tag "hiking" sur un chemin) en 3 symbolique habituelles en France, un surlignage orangé/rouge pour les GR, orangé pour les TR, jaune pour les PR
 
