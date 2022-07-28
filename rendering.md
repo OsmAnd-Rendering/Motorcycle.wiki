@@ -31,6 +31,12 @@ pas de limitations, vous pouvez l'organiser/nommer comme vous voulez<br>
 ## order
 les éléments qui ne figurent pas dans ce paragraphe ne seront pas affichés (utilisez des jokers ou des définitions vides `=""`)<br>
 la valeur va de 1 à 200, 1 étant le plus en dessous de la pile lors de l'affichage (les polygons en premier, les lignes ensuite et enfin les points)<br>
+<br>
+si vous ne voyez pas un élément que vous savez exister dans OpenStreetMap, commencez par vérifier s'il est bien inclus par OsmAnd dans la carte en le cherchant avec son tag osm dans ce [fichier](https://github.com/osmandapp/OsmAnd-resources/blob/master/obf_creation/rendering_types.xml)<br>
+si vous l'avez trouvé et que vous ne le voyez pas, vérifiez dans ce chapitre "order" de votre style s'il est bien traité quelque part ...<br>
+vous pouvez "tricher" (pour test par exemple) en rajoutant avant la fin du chapitre ceci qui fera apparaitre n'importe quel élément <br>
+	`			<case tag="" value=""/>`
+<br><br>
 il existe quelques subtilités comme obtenir (ou pas) un point depuis un polygon<br>
 convertir un polygon en line (pas de remplissage)<br>
 
@@ -68,6 +74,8 @@ ici 2 réglages selon le zoom pour la quantité de symboles affichés (ces param
 ## point
 <b>ATTENTION</b> l'ordre est inversé par rapport au paragraphe "order", plus le chiffre est petit plus le point (l'icone) est prioritaire à l'affichage<br>
 <b>iconVisibleSize</b> ne semble pas fonctionner<br>
+
+c'est ici que vous choisissez parmi les icones **imposées** par OsmAnd et disponibles [ici](https://github.com/osmandapp/OsmAnd-resources/tree/master/icons/svg)
 
 ## polygon
 rien de particulier si vous avez bien géré vos "order" (polygon en line ou point au centre du polygon)<br>
