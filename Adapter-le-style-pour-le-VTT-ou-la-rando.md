@@ -95,3 +95,20 @@ chaque niveau regroupe les tags osm que j'ai jugés opportuns pour définir une 
 ici le bloc "facile" (très carrossable pour n'importe quel véhicule), ce sont les chemins marrons sur la carte, leur épaisseur varie en fonction du zoom pour une meilleure lisibilité et ils sont aussi utilisés dans une variante du style "lessDetailled" avec une couleur différente.
 
 Vous pouvez déplacer n'importe quel `<case additional=` dans n'importe quel bloc pour définir votre propre échelle de "praticabilité" d'un chemin.
+
+# Balisages
+ils sont regroupés en 3 catégories à partir de la ligne 3853 du bloc "line" du fichier
+
+### vélo
+ils sont invisibles dans ma version à cause du `strokeWidth="0.1:1` il suffit de la modifier pour les faire apparaitre ;)
+
+		`<!-- balisage vélo -->`
+		`<switch minzoom="10" color="#0000ffff" >`
+			`<case tag="route_bicycle" value=""/>`
+			`<apply minzoom="10" strokeWidth="0.1:1" />`
+		`</switch>`
+
+### VTT
+ils sont en surlignage bleu sur la carte avec une icone de vélo bleue dans un cercle blanc qui permet de les selectionner pour obtenir la trace.
+![vtt](https://user-images.githubusercontent.com/83398215/181530678-81f40620-15ed-46c1-b8b1-c2b6552f779f.png)
+
