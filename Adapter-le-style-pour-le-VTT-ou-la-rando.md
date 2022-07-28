@@ -112,3 +112,33 @@ ils sont invisibles dans ma version à cause du `strokeWidth="0.1:1` il suffit d
 ils sont en surlignage bleu sur la carte avec une icone de vélo bleue dans un cercle blanc qui permet de les selectionner pour obtenir la trace.
 ![vtt](https://user-images.githubusercontent.com/83398215/181530678-81f40620-15ed-46c1-b8b1-c2b6552f779f.png)
 
+### Pedestre
+toutes les catégories sont représentées (même le simple tag "hiking" sur un chemin) en 3 symbolique habituelles en France, un surlignage orangé/rouge pour les GR, orangé pour les TR, jaune pour les PR
+
+		`<!-- balisages pedestre -->`
+		`<switch  balisage="false" >`
+			`<case minzoom="12" tag="network_iwn" value="" color="#ffddaa" shadowColor="#99ffddaa"  strokeWidth="0.1:1" />`
+			`<case minzoom="12" tag="network_nwn" value="" color="#ffddaa" shadowColor="#99ffddaa" strokeWidth="0.1:1" />`
+			`<case minzoom="13" tag="network_rwn" value="" color="#ffeeaa" shadowColor="#99ffeeaa" strokeWidth="0.1:1" />`
+			`<case minzoom="15" tag="network_lwn" value="" color="#ffffcc" shadowColor="#99ffffcc"  strokeWidth="0.1:1" />`
+			`<case minzoom="15" tag="route_hiking" value="" color="#ffffcc" shadowColor="#99ffffcc"  strokeWidth="0.1:1" />`
+			`<case minzoom="15" tag="route" value="hiking" color="#ffffcc" shadowColor="#99ffffcc"  strokeWidth="0.1:1" />`
+			`<case minzoom="15" tag="hiking" value="yes" color="#ffffcc" shadowColor="#99ffffcc"  strokeWidth="0.1:1" />`
+				`<apply>`
+					`<case maxzoom="13" shadowRadius="2:2" />`
+					`<case maxzoom="14" shadowRadius="2.5:2.5" />`
+					`<case maxzoom="15" shadowRadius="3:3" />`
+					`<case maxzoom="16" shadowRadius="3.5:3.5" />`
+					`<case maxzoom="17" shadowRadius="4:4" />`
+					`<case maxzoom="18" shadowRadius="4.5:4.5" />`
+					`<case maxzoom="19" shadowRadius="5:5" />`
+					`<case maxzoom="20" shadowRadius="5.5:5.5" />`
+					`<case minzoom="21" shadowRadius="6:6" />`
+				`</apply>`
+			`<apply_if noPolygons="true" color="#30ffff00" shadowColor="#30ffff00"/>`
+			`<apply_if nightMode="true" color="#00ffff00" shadowColor="#22ffff66"  />`
+			`<apply_if lessDetailed="true" strokeWidth="0:0" shadowRadius="0"/>`
+		`</switch>`
+
+j'ai ici utilisé les "shadowColor" à la place des "strokeWidth" pour résoudre des problèmes de chevauchement/opacité<br>
+pour modifier l'épaisseur vous devez augmenter les "shadowRadius" , pour changer les couleurs vous devez modifier les "shadowColor"
