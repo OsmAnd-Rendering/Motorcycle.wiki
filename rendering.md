@@ -36,7 +36,18 @@ l'intérêt étant de n'avoir à modifier que la variable pour que ce soit mis �
 
 ### cas de 	`<renderingAttribute name="routeInfo_roadClass"> `
 il défini le contenu du bloc "Type de route" dans les "Détails" du calcul d'itinéraire<br>
-<b>ATTENTION</b> il peut faire planter iOS avec des `attrStringValue` différents de ceux utilisés par défaut (précisions à venir après tests)<br>
+<b>ATTENTION</b> il peut faire planter iOS avec des `attrStringValue` différents de ceux utilisés par défaut (précisions à venir après tests)
+
+		`<case tag="highway" value="track" attrColorValue="$trackColor" attrStringValue="highway_class_track"/><!-- traduit Piste-->`
+		`<case tag="highway" value="path" attrColorValue="#ff0000" attrStringValue="highway_class_path"/><!-- traduit chemin-->`
+		`<case tag="highway" value="pedestrian" attrColorValue="#ff0000" attrStringValue="highway_class_path"/>`
+		`<case tag="highway" value="footway"  attrColorValue="#ff0000" attrStringValue="highway_class_path"/>`
+		`<case tag="highway" value="bridleway" attrColorValue="#ff0000" attrStringValue="highway_class_bridleway"/>`
+		`<case tag="highway" value="steps" attrColorValue="#ff0000" attrStringValue="highway_class_steps"/>`
+		`<case tag="highway" value="cycleway" attrColorValue="#ff0000" attrStringValue="highway_class_cycleway"/>`
+	`</renderingAttribute> `
+
+![type_toute](https://user-images.githubusercontent.com/83398215/181505221-f3637398-8b5b-4e5b-8397-706fc4fce725.png)
 
 ### 	`<renderingAttribute name="routeInfo_tracktype">`
 défini le contenu du bloc "Dureté de la surface" dans les "Détails" du calcul d'itinéraire<br>
