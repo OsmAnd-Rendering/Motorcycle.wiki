@@ -51,8 +51,23 @@ il défini le contenu du bloc "Type de route" dans les "Détails" du calcul d'it
 
 ### 	`<renderingAttribute name="routeInfo_tracktype">`
 défini le contenu du bloc "Dureté de la surface" dans les "Détails" du calcul d'itinéraire<br>
-pas de limitations, vous pouvez l'organiser/nommer comme vous voulez<br>
-<br>
+pas de limitations, vous pouvez l'organiser/nommer comme vous voulez
+
+	`<renderingAttribute name="routeInfo_tracktype"> <!-- dureté de la surface-->`
+		`<case tag="highway" value="service" attrColorValue="$trackColor" attrStringValue="carrossable"/>`
+		`<case additional="tracktype=grade1" attrColorValue="$trackColor" attrStringValue="carrossable"/>`
+		`<case additional="tracktype=grade2" attrColorValue="$trackColor" attrStringValue="carrossable"/> `
+		`<case additional="tracktype=grade3" attrColorValue="$trackColor" attrStringValue="carrossable grossier"/>`
+		`<case additional="tracktype=grade4" attrColorValue="$trackColor_2" attrStringValue="carrossable selon météo"/>`
+		`<case additional="tracktype=grade5" attrColorValue="$trackColor_2" attrStringValue="sol nu"/>`
+		`<case tag="highway" value="track" attrColorValue="$trackColor_2" attrStringValue="chemin non précisé"/>`
+		`<case tag="highway" value="path" attrColorValue="#ff0000" attrStringValue="sentier"/>`
+		`<case tag="highway" value="footway" attrColorValue="#ff0000" attrStringValue="sentier"/>`
+		`<case tag="highway" value="bridleway" attrColorValue="#ff0000" attrStringValue="cavalier"/>`
+		`<case tag="highway" value="steps" attrColorValue="#ff0000" attrStringValue="escalier"/>`
+		`<case tag="highway" value="cycleway" attrColorValue="#ff0000" attrStringValue="piste cyclable"/>`
+
+![dureté](https://user-images.githubusercontent.com/83398215/181505973-219481e1-b97f-4ec7-9932-d6a79329b9e7.png)
 
 # order
 
@@ -139,4 +154,5 @@ chaque ligne peut avoir plusieurs attributs "color" (color, color_0, color_1 etc
 les couleurs se recouvrent les unes les autres selon leur index (0 en dessous de 1 en dessous de 2 etc)
 
 il y-à de nombreuses limitations liées au moteur de rendu (openGL sur iOS, java sur Android) à la définition des périphériques et les niveaux de zoom, il est assez complexe d'obtenir parfois le rendu désiré et il faut "tricher".
+
 
