@@ -114,7 +114,11 @@ par exemple les icones des parcours VTT
 				`<apply_if nightMode="true" icon="osmc_blue_bicycle" textShield="osmc_blue_circle_bg" textMinDistance="130"/>`
 		`</switch>`
 avec les réglages qui gèrent la quantité de symboles affichés (textMinDistance et intersectionMargin qui repousse ou supprime les autres textes à proximité)<br>
-ici 2 réglages selon le zoom pour la quantité de symboles affichés (ces paramètres nécessitent beaucoup de tests sur différentes résolution de périphérique pour être satisfaisants)<br>
+ici 2 réglages selon le zoom pour la quantité de symboles affichés (ces paramètres nécessitent beaucoup de tests sur différentes résolution de périphérique pour être satisfaisants)
+
+![vtt](https://user-images.githubusercontent.com/83398215/181506962-23f4181e-2a0e-46f2-b606-a5252094ca4c.png)<br>
+ou chaque icone permet dans les dernières versions d' OsmAnd de charger l'itinéraire (ici VTT) comme une trace avec les infos associées
+
 
 # point
 
