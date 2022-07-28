@@ -142,3 +142,60 @@ toutes les catégories sont représentées (même le simple tag "hiking" sur un 
 
 j'ai ici utilisé les "shadowColor" à la place des "strokeWidth" pour résoudre des problèmes de chevauchement/opacité<br>
 pour modifier l'épaisseur vous devez augmenter les "shadowRadius" , pour changer les couleurs vous devez modifier les "shadowColor"
+
+### symboles et Ref pedestres
+ils sont dans le bloc "text" du fichier à la ligne 890<br>
+3 blocs pour 3 symboles usuels (blanc/rouge pour GR), (jaune/orange pour TR), (jaune pour PR)
+
+ici le niveau GR
+
+			`<!-- hiking ref -->`
+			`<switch minzoom="15" lessDetailed="false">`
+				`<case tag="network_iwn" value=""  nameTag="hiking_route_ref"/>`
+				`<case tag="network_nwn" value=""  nameTag="hiking_route_ref"/>`
+				`<apply textColor="#ff0000" textHaloColor="#ffffff" textHaloRadius="3" textBold="true" textOnPath="false" textOrder="75" >`
+					`<case  maxzoom="15" textSize="9" />`
+					`<case maxzoom="16" textSize="10" />`
+					`<case minzoom="17" maxzoom="17" textSize="11" />`
+				`</apply>`
+				`<apply_if nightMode="true" textColor="#ffffff" textHaloColor="#ff0000"  textHaloRadius="1"/>`
+			`</switch>`
+
+			`<!-- symboles hiking -->`
+			`<switch lessDetailed="false" textMinDistance="250" >`
+				`<switch minzoom="13" textOnPath="false" textSize="0" textColor="#00ff0000" textOrder="70" >`
+					`<case tag="network_nwn" value=""  nameTag="hiking_route_name"/>`
+					`<case tag="network_iwn" value=""  nameTag="hiking_route_name"/>`
+					`<apply>`
+						`<case icon="osmc_red_lower" textShield="osmc_white_bg" />`
+						`<apply_if maxzoom="12"  intersectionMargin="50"/>`
+						`<apply_if maxzoom="13"  intersectionMargin="40"/>`
+						`<apply_if maxzoom="14"  intersectionMargin="20"/>`
+						`<apply_if minzoom="15"  intersectionMargin="10"/>`
+					`</apply>`
+					`<apply_if nightMode="true" textMinDistance="70" textShield="osmc_white_upper"/>`
+				`</switch>`
+
+### symboles VTT
+en suivant dans le bloc "line" du fichier à la ligne 970
+
+		`<!-- MTB-->`
+		`<switch minzoom="17" lessDetailed="false" textWrapWidth="25" textOrder="80">`
+			`<case tag="route_mtb" value="" nameTag="bicycle_ref" nameTag2="mtb:name" textDy="12" textColor="#ff0000"/>`
+			`<case tag="route_mtb" value="" nameTag="bicycle_mtb:name"  textDy="-24" textColor="#00ff00"/>`
+			`<case tag="route_mtb" value="" nameTag="" textDy="-12" textColor="#003366"/>`
+			`<apply  >`
+				`<case  textHaloColor="#ffffff" textHaloRadius="3" textOnPath="true" textSize="10"  />`
+				`<apply_if nightMode="true" textHaloColor="#000000" textColor="#6699cc" />`
+			`</apply>`
+		`</switch> `
+		`<!-- MTB icon -->`
+		`<switch lessDetailed="false" balisage="false" minzoom="14" textOnPath="false" textSize="0" textOrder="169"  >`
+				`<case tag="route_mtb" value=""  nameTag="name"/>`
+				`<case tag="route_mtb" value=""  />`
+				`<apply icon="osmc_blue_bicycle" textShield="osmc_blue_circle_bg">`
+					`<case maxzoom="14"  intersectionMargin="60" textMinDistance="450"/>`
+					`<case minzoom="15"  intersectionMargin="30" textMinDistance="300"/>`
+				`</apply>`
+				`<apply_if nightMode="true" icon="osmc_blue_bicycle" textShield="osmc_blue_circle_bg" textMinDistance="130"/>`
+		`</switch>`
