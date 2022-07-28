@@ -101,9 +101,17 @@ ici les surfaces "eau"
 				`<apply color_2="#90c0ff" strokeWidth_2="1:1"/>`
 			`</switch>`
 
-color est la couleur de remplissage<br>
-color_2 est la couleur du contour a laquelle vous devez impérativement associer un strokeWidth_2 pour définir son épaisseur
+"color" est la couleur de remplissage<br>
+"color_2" est la couleur du contour a laquelle vous devez impérativement associer un "strokeWidth_2" pour définir son épaisseur
 
 # line
 
 rien de particulier si vous avez bien géré vos "order" (polygon en line)<br>
+
+chaque ligne peut avoir en plus des attributs "color" un attribut "shadowColor" qui est la bordure (pratique pour les route mais avec certains défauts, comme par exemple un ordre qui ne suit pas celui de la ligne)
+
+chaque ligne peut avoir plusieurs attributs "color" (color, color_0, color_1 etc) il faut à chaque fois lui définir son "strokeWidth" selon le même principe de numérotation, ce qui permet de définir une ligne plusieurs fois, comme pour les ponts par exemple ou "color" est la couleur de la route et "color_1" la couleur de la route quand elle est un pont.<br>
+les couleurs se recouvrent les unes les autres selon leur index (0 en dessous de 1 en dessous de 2 etc)
+
+il y-à de nombreuses limitations liées au moteur de rendu (openGL sur iOS, java sur Android) à la définition des périphériques et les niveaux de zoom, il est assez complexe d'obtenir parfois le rendu désiré et il faut "tricher".
+
