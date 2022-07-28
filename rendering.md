@@ -43,6 +43,21 @@ je n'ai pas réussi à vraiment comprendre l'incidence des ces paramètres <b>in
 le <b>textMinDistance</b> permet de gérer le nombre de texte de même type affichés (le long d'une rivière par exemple), plus il est petit (en pixel ?) plus il y à de texte affichés<br>
 c'est ici que se gère les icones le long des balisages par exemple ou les ref des routes<br>
 
+par exemple les icones des parcours VTT
+
+		`<!-- MTB icon -->`
+		`<switch lessDetailed="false" balisage="false" minzoom="14" textOnPath="false" textSize="0" textOrder="169"  >`
+				`<case tag="route_mtb" value=""  nameTag="name"/>`
+				`<case tag="route_mtb" value=""  />`
+				`<apply icon="osmc_blue_bicycle" textShield="osmc_blue_circle_bg">`
+					`<case maxzoom="14"  intersectionMargin="60" textMinDistance="450"/>`
+					`<case minzoom="15"  intersectionMargin="30" textMinDistance="300"/>`
+				`</apply>`
+				`<apply_if nightMode="true" icon="osmc_blue_bicycle" textShield="osmc_blue_circle_bg" textMinDistance="130"/>`
+		`</switch>`
+avec les réglages qui gèrent la quantité de symboles affichés (textMinDistance et intersectionMargin qui repousse ou supprime les autres textes à proximité)<br>
+ici 2 réglages selon le zoom pour la quantité de symboles affichés (ces paramètres nécessitent beaucoup de tests sur différentes résolution de périphérique pour être satisfaisants)<br>
+
 ## point
 <b>ATTENTION</b> l'ordre est inversé par rapport au paragraphe "order", plus le chiffre est petit plus le point (l'icone) est prioritaire à l'affichage<br>
 <b>iconVisibleSize</b> ne semble pas fonctionner<br>
