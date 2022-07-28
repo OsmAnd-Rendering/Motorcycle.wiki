@@ -23,7 +23,15 @@ par exemple la couleur des chemins
 		`<case attrColorValue="#996600"/>`
 	`</renderingAttribute>`
 
-chaque fois que l'on voudra utiliser cette variable (ici une couleur en hexadecimal RVB) on mettra $trackcolor à la place de #RVB<br>
+chaque fois que l'on voudra utiliser cette variable (ici une couleur en hexadecimal RVB) on mettra $trackcolor à la place de #RVB
+
+				`<!-- carrossable -->`
+				`<switch >`
+					`<case additional="surface=pebblestone" />`
+					`<case additional="smoothness=very_bad" />`
+					`<case additional="tracktype=grade3" />`
+					`<apply minzoom="12" color_5="$trackColor" >`
+
 l'intérêt étant de n'avoir à modifier que la variable pour que ce soit mis à jour dans tout le reste du style.
 
 ### cas de 	`<renderingAttribute name="routeInfo_roadClass"> `
