@@ -53,7 +53,9 @@ et renvoi au bloc "avoid_track" du bloc "priority" (voir plus loin)
 				`<select value="0" t="highway" v="track"/><!--chemins non taggรฉs-->`
 			`</if>`
 
-ou chaque **value="0"** interdit l'utilisation pour le routage.
+ou chaque **value="0"** interdit l'utilisation pour le routage.<br>
+c'est assez paradoxal dans un routage dédié aux chemins de ne vouloir rouler que sur la route ..<br>
+mais suite à la demande d'un utilisateur qui voyage beaucoup et qui trouvais que mon routage le faisais passer par de toutes petites routes magnifiques qu'aucun autre GPS n'emprunte jamais, il m'a demandé de faire cette option pour pouvoir passer par ces routes sans prendre de chemins en cas de fatigue de sa part, le plus surprenant est que ça fonctionne en prenant parfois de tout petits bouts de chemins sinon le calcul échouerai.
 
 ## le bloc "access"
 
