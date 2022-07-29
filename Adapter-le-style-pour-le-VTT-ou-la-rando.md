@@ -94,7 +94,7 @@ chaque niveau regroupe les tags osm que j'ai jugés opportuns pour définir une 
 
 ici le bloc "facile" (très carrossable pour n'importe quel véhicule), ce sont les chemins marrons sur la carte, leur épaisseur varie en fonction du zoom pour une meilleure lisibilité et ils sont aussi utilisés dans une variante du style "lessDetailled" avec une couleur différente.
 
-Vous pouvez déplacer n'importe quel `<case additional=` dans n'importe quel bloc pour définir votre propre échelle de "praticabilité" d'un chemin.
+Vous pouvez déplacer n'importe quel `<case additional=` dans n'importe quel bloc (facile/carrossable/medium/hard/impassable) pour réorganiser votre propre échelle de "praticabilité" d'un chemin.
 
 # Balisages
 ils sont regroupés en 3 catégories à partir de la ligne 3853 du bloc "line" du fichier
@@ -109,7 +109,7 @@ ils sont invisibles dans ma version à cause du `strokeWidth="0.1:1` il suffit d
 		`</switch>`
 
 ### VTT
-ils sont en surlignage bleu sur la carte avec une icone de vélo bleue dans un cercle blanc qui permet de les selectionner pour obtenir la trace.
+ils sont en surlignage bleu sur la carte avec une icône de vélo bleue dans un cercle blanc qui permet de les sélectionner pour obtenir la trace (sur Android).
 ![vtt](https://user-images.githubusercontent.com/83398215/181530678-81f40620-15ed-46c1-b8b1-c2b6552f779f.png)
 
 		`<!-- balisage VTT -->`
@@ -141,6 +141,9 @@ ils sont en surlignage bleu sur la carte avec une icone de vélo bleue dans un c
 				`</apply_if>`
 			`</apply>`
 		`</switch>`
+
+j'ai ici utilisé les "shadowColor" à la place des "strokeWidth" pour résoudre des problèmes de chevauchement/opacité<br>
+pour modifier l'épaisseur vous devez augmenter les "shadowRadius" , pour changer les couleurs vous devez modifier les "shadowColor"
 
 ### Pedestre
 toutes les catégories sont représentées (même le simple tag "hiking" sur un chemin) en 3 symbolique habituelles en France, un surlignage orangé/rouge pour les GR, orangé pour les TR, jaune pour les PR
@@ -193,10 +196,10 @@ ici le niveau GR
 
 			`<!-- symboles hiking -->`
 			`<switch lessDetailed="false" textMinDistance="250" >`
-				`<switch minzoom="13" textOnPath="false" textSize="0" textColor="#00ff0000" textOrder="70" >`
+				`<switch minzoom="13" textOnPath="false" textSize="10" textColor="#00ff0000" textOrder="70" >`
 					`<case tag="network_nwn" value=""  nameTag="hiking_route_name"/>`
 					`<case tag="network_iwn" value=""  nameTag="hiking_route_name"/>`
-					`<apply>`
+					`<apply textMinDistance="100">`
 						`<case icon="osmc_red_lower" textShield="osmc_white_bg" />`
 						`<apply_if maxzoom="12"  intersectionMargin="50"/>`
 						`<apply_if maxzoom="13"  intersectionMargin="40"/>`
@@ -205,6 +208,9 @@ ici le niveau GR
 					`</apply>`
 					`<apply_if nightMode="true" textMinDistance="70" textShield="osmc_white_upper"/>`
 				`</switch>`
+
+premier bloc pour les références des parcours<br>
+second bloc pour les icônes avec le texte invisible (pour iOS)
 
 ### symboles VTT
 en suivant dans le bloc "line" du fichier à la ligne 970
@@ -220,12 +226,14 @@ en suivant dans le bloc "line" du fichier à la ligne 970
 			`</apply>`
 		`</switch> `
 		`<!-- MTB icon -->`
-		`<switch lessDetailed="false" balisage="false" minzoom="14" textOnPath="false" textSize="0" textOrder="169"  >`
-				`<case tag="route_mtb" value=""  nameTag="name"/>`
-				`<case tag="route_mtb" value=""  />`
-				`<apply icon="osmc_blue_bicycle" textShield="osmc_blue_circle_bg">`
-					`<case maxzoom="14"  intersectionMargin="60" textMinDistance="450"/>`
-					`<case minzoom="15"  intersectionMargin="30" textMinDistance="300"/>`
+		`<switch lessDetailed="false" balisage="false" minzoom="14" textOnPath="false" textSize="10" textOrder="169"  textMinDistance="250" >`
+				`<case tag="route_mtb" value="" nameTag="bicycle_ref" nameTag2="mtb:name"/>`
+				`<case tag="route_mtb" value="" nameTag="bicycle_mtb:name" />`
+				`<case tag="route_mtb" value="" nameTag="" />`
+				`<apply textMinDistance="100" textColor="#00ffffff">`
+					`<case icon="osmc_blue_bicycle" textShield="osmc_blue_circle_bg"  />`
+					`<apply_if maxzoom="14"  intersectionMargin="60" />`
+					`<apply_if minzoom="15"  intersectionMargin="30" />`
 				`</apply>`
 				`<apply_if nightMode="true" icon="osmc_blue_bicycle" textShield="osmc_blue_circle_bg" textMinDistance="130"/>`
 		`</switch>`
