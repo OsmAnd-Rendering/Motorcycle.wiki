@@ -114,5 +114,11 @@ ici pour "gros trail"
 			`<select value="3" t="tracktype" v="grade1"/>`
 			`<select value="0.1" t="highway" v="track"/><!--chemins sans tags-->`
 
+toute la hiérarchie est définie ici les "**grade1**" ont le chiffre le plus élevé quand une route secondaire à "**0.2**"<br>
+intercalés on trouve les "**if**" en relation avec les options proposées dans les options de guidage du profil (selon ce qu'elles modifient, l'ordre est important sinon les valeurs ne seront pas appliquées, elles s'appliquent une fois dans l'ordre ou le tag est choisi (un chemin qui est à la fois boue et grade1 ce qui est incohérent mais souvent présent dans osm sera traité une seule fois avec le premier tag appelé, ici je vous conseille de mettre "mud" pour boue en premier ^^)
 
+## le bloc "obstacle"
+interdit ou pénalise en fonction d'éléments présents dans osm et listés dans le bloc
 
+## le bloc "penalty_transition"
+ne présente pas d'intérêt pour notre usage (voir doc dans le fichier routing.xml d' OsmAnd)
