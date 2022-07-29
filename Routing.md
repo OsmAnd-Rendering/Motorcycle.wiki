@@ -24,3 +24,32 @@ au début de ce bloc les options dans le menu "guidage" du profil auquel sera af
 qui se traduit comme ça à l'utilisation<br>
 ![no_chemins](https://user-images.githubusercontent.com/83398215/181760799-216d011a-6373-4f8d-8903-1a252acb67b3.png)
 
+et renvoi au bloc plus loin
+
+			`<if param="avoid_track">`
+				`<select value="0" t="ford" v="yes"/>`
+				`<select value="0" t="surface" v="mud"/>`
+				`<select value="0" t="surface" v="grass"/>`
+				`<select value="0" t="surface" v="sand"/>`
+				`<select value="0" t="surface" v="dirt"/>`
+				`<select value="0" t="surface" v="earth"/>`
+				`<select value="0" t="surface" v="unpaved"/>`
+				`<select value="0" t="surface" v="ground"/>`
+				`<select value="0" t="tracktype" v="grade5"/>			`
+				`<select value="0" t="tracktype" v="grade4"/>			`
+				`<select value="0" t="surface" v="compacted"/>`
+				`<select value="0" t="surface" v="gravel"/>`
+				`<select value="0" t="surface" v="pebblestone"/>`
+				`<select value="0" t="surface" v="paved"/>`
+				`<select value="0" t="surface" v="paving_stones"/>`
+				`<select value="0" t="tracktype" v="grade3"/>`
+				`<select value="0.2" t="surface" v="fine_gravel"/>`
+				`<select value="1" t="surface" v="asphalt"/>`
+				`<select value="0.8" t="surface" v="concrete"/>`
+				`<select value="0" t="tracktype" v="grade2"/>`
+				`<select value="0.3" t="tracktype" v="grade1"/>`
+				`<select value="0" t="highway" v="track"/><!--chemins non taggรฉs-->`
+			`</if>`
+
+ou chaque **value="0"** interdit l'utilisation pour le routage.
+
