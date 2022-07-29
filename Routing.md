@@ -7,7 +7,8 @@ j'ai conservée uniquement la partie concernant l'auto que j'ai adaptée pour 3 
 
 pour suivre les catégories de chemins définies dans le style d'affichage.
 
-parmi les paramètres importants, **` <attribute name="heuristicCoefficient" value="7.0" /> `** joue énormément sur la vitesse de calcul d'un itinéraire d'une part et sur sa "conformité" aux critères exprimés ensuite (bien sur c'est inversement proportionnel !!! plus il est élevé moins les résultats sont "précis" par rapport à un idéal temps/distance entre 2 points.<br>
+parmi les paramètres importants, **` <attribute name="heuristicCoefficient" value="7.0" /> `** joue énormément sur la vitesse de calcul d'un itinéraire d'une part et sur sa "conformité" aux critères exprimés ensuite (bien sur c'est inversement proportionnel !!! <br>
+plus il est élevé moins les résultats sont "précis" par rapport à un idéal temps/distance entre 2 points.)<br>
 c'est assez théorique et dans mes essais je n'ai rien trouvé de vraiment "choquant" quand aux choix de chemins (ce qui m'intéresse en premier lieu)<br>
 ici la valeur **7.0** présente un bon compromis vitesse de calcul/choix de chemins, vous pouvez expérimenter d'autres valeurs à volonté.
 
