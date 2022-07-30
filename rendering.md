@@ -1,6 +1,6 @@
 # rendering
-
-### le style commence par la définition de propriété "générique" <br>
+le style commence par la définition de 
+### propriété "générique"
 les menus optionnels, par exemple :
 ```
 	<!-- ajout cricri enlève balisages -->
@@ -16,7 +16,9 @@ ce "switch" apparaitra dans le menu "hide" des options du style.<br>
 <br>
 ![cacher_balisages](https://user-images.githubusercontent.com/83398215/181503324-39b36f54-30c1-4dde-b8f4-722faa6df693.png)
 
-### ensuite la définition des "variables" qui pourront être réutilisées à volonté pour remplacer une valeur à condition de mettre $avant_leur_nom, <br>
+ensuite la définition des 
+### "variables"
+qui pourront être réutilisées à volonté pour remplacer une valeur à condition de mettre $avant_leur_nom, <br>
 par exemple la couleur des chemins
 ```
 	<renderingAttribute name="trackColor">
