@@ -15,3 +15,5 @@ mise en oeuvre
 				        <case minzoom="13" strokeWidth="16" />
 				    </apply_if>
 			</switch>`
+
+l'OpenGL ne fonctionne pas dans la version F-droid
