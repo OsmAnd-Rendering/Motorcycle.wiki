@@ -1,6 +1,6 @@
 ## engine_v1 false = OpenGL
 mise en oeuvre
-``````````````
+```
 			<switch minzoom="10"  >
 				<case tag="waterway" value="river" />
 					<apply_if additional="tunnel=flooded" pathEffect="2_5"/>
@@ -14,6 +14,7 @@ mise en oeuvre
 				        <case maxzoom="12" strokeWidth="8" />
 				        <case minzoom="13" strokeWidth="16" />
 				    </apply_if>
-			</switch>`
+			</switch>
+```
 
 l'OpenGL ne fonctionne pas dans la version F-droid
