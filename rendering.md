@@ -148,6 +148,8 @@ ici les surfaces "eau"
 "color" est la couleur de remplissage<br>
 "color_2" est la couleur du contour a laquelle vous devez impérativement associer un "strokeWidth_2" pour définir son épaisseur
 
+**ATTENTION** ne pas utiliser "**color_0**" comme remplissage (héritée de shader), le polygon sera invisible en OpenGL.
+
 # line
 
 rien de particulier si vous avez bien géré vos "order" (polygon en line)<br>
