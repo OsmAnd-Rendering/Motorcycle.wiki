@@ -1,7 +1,7 @@
-[modifier le style](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/Adapter-le-style-pour-le-VTT-ou-la-rando)
+# [modifier le style](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/Adapter-le-style-pour-le-VTT-ou-la-rando)
 
-[installation](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/installation)
+# [installation manuelle](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/installation)
 
-[le fichier render.xml](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/rendering)
+# [le fichier render.xml](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/rendering)
 
-[le routage](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/Routing)
+# [le routage](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/Routing)
