@@ -51,6 +51,7 @@ j'ai retenu 5 niveaux de "qualité" (carrossabilité pour un usage moto / 4x4) e
 
 chaque niveau regroupe les tags osm que j'ai jugés opportuns pour définir une couleur et une épaisseur aux chemins
 ```
+				<!-- facile -->
 				<switch>
 					<case additional="surface=gravel" />
 					<case additional="surface=paved" />
@@ -101,6 +102,7 @@ ils sont regroupés en 3 catégories à partir de la ligne 3853 du bloc "line" d
 
 ## vélo
 ils sont invisibles dans ma version à cause du `strokeWidth="0.1:1` il suffit de la modifier pour les faire apparaitre ;)
+
 ```
 		<!-- balisage vélo -->
 		<switch minzoom="10" color="#0000ffff" >
@@ -111,7 +113,9 @@ ils sont invisibles dans ma version à cause du `strokeWidth="0.1:1` il suffit d
 
 ## VTT
 ils sont en surlignage bleu sur la carte avec une icône de vélo bleue dans un cercle blanc qui permet de les sélectionner pour obtenir la trace (sur Android).
+
 ![vtt](https://user-images.githubusercontent.com/83398215/181530678-81f40620-15ed-46c1-b8b1-c2b6552f779f.png)
+
 ```
 		<!-- balisage VTT -->
 		<switch balisage="false" >
@@ -143,6 +147,7 @@ ils sont en surlignage bleu sur la carte avec une icône de vélo bleue dans un 
 			</apply>
 		</switch>
 ```
+
 j'ai ici utilisé les "shadowColor" à la place des "strokeWidth" pour résoudre des problèmes de chevauchement/opacité<br>
 pour modifier l'épaisseur vous devez augmenter les "shadowRadius" , pour changer les couleurs vous devez modifier les "shadowColor"
 
@@ -182,6 +187,7 @@ ils sont dans le bloc "text" du fichier à la ligne 890<br>
 3 blocs pour 3 symboles usuels (blanc/rouge pour GR), (jaune/orange pour TR), (jaune pour PR)
 
 ici le niveau GR
+
 ```
 			<!-- hiking ref -->
 			<switch minzoom="15" lessDetailed="false">
