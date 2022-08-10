@@ -16,3 +16,36 @@ les 3 profils fournis dans le fichier d'installation sont pré-configurés comme
 
 ## le profil **gros trail** et n'importe quel autre
 - pour **le profil gros trail** les chemins en vert sont moins foncés (meilleure différentiation avec les pistes marrons) et les sentiers en gris.
+
+# mode **IGN**
+dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" pour
+- d'une part ressembler aux cartes IGN 1/25000 bleue (meilleure lisibilité de certains éléments au détriment de précisions sur les chemins)
+- d'autre part permettre l'affichage en "sous couche" des cartes IGN fournie en "live" ou préalablement enregistrées sans perturber la lisibilité.
+
+### lors de l'utilisation du mode "comme IGN" avec les cartes en arrière plan les éléments suivants sont désactivés
+- ruisseau / rivière
+- points au sol sauf **barrières**
+- textes
+- courbes de niveau
+
+les niveaux d'apparition des éléments sont synchronisés avec celui des cartes.
+
+# mode **moins détaillé**
+pour une utilisation "routière" (n'apparait pas pour le profil **enduro**)
+- seules les pistes sont représentées en gris vert
+- pas de balisages
+- moins de points (nature / sol etc)
+- courbes de niveau uniquement aux zooms élevés
+
+# mode **en cas de carte arrière plan**
+disponible dans les 3 profils<br>
+- ajoute un "sous lignage" sombre aux chemins pour les rendre plus visible sur imagerie sattelitaire
+- bascule les sentiers en gris clair pour la lisibilité
+- couleurs adaptées pour divers éléments
+
+(la lisibilité est améliorée pour les texte en basculant sur le mode nuit )
+
+# mode **nuit**
+pour économiser de la batterie avec un écran OLED
+- adapte les couleurs de divers éléments
+- désactive certains éléments
