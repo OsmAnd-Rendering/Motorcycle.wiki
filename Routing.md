@@ -25,6 +25,7 @@ au début de ce bloc les options dans le menu "guidage" du profil auquel sera af
 `		<parameter id="avoid_track" name="pas de chemins" description="evite les chemins" type="boolean" default="false"/>`
 
 qui se traduit comme ça à l'utilisation<br>
+
 ![no_chemins](https://user-images.githubusercontent.com/83398215/181760799-216d011a-6373-4f8d-8903-1a252acb67b3.png)
 
 et renvoi au bloc "avoid_track" du bloc "priority" (voir plus loin)
