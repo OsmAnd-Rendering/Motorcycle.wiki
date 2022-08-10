@@ -7,7 +7,7 @@
 🇫🇷  [installation manuelle](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AB%F0%9F%87%B7--installation-manelle)<br>
 🇬🇧  [Manual install](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AC%F0%9F%87%A7--Manual-install)
 
-🇫🇷  [le fichier render.xml](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/rendering)<br>
+🇫🇷  [le fichier render.xml](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AB%F0%9F%87%B7--rendering)<br>
 🇬🇧  [styling](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AC%F0%9F%87%A7--Rendering)
 
 🇫🇷  [le routage](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/Routing)<br>
