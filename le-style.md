@@ -22,19 +22,24 @@ les courbes de niveau et l'ombrage du terrain apparaissent au zoom 200m (si le z
 ## le profil **gros trail** et n'importe quel autre
 - pour **le profil gros trail** les chemins en vert sont moins foncés (meilleure différentiation avec les pistes marrons) et les sentiers en gris.
 
+![gros_trail](https://user-images.githubusercontent.com/83398215/183851725-41acaa6f-19a1-4b29-8ac1-cfb78de99138.jpg)
 
 # mode **IGN**
 dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" pour
 - d'une part ressembler aux cartes IGN 1/25000 bleue (meilleure lisibilité de certains éléments au détriment de précisions sur les chemins)
 - d'autre part permettre l'affichage en "sous couche" des cartes IGN fournie en "live" ou préalablement enregistrées sans perturber la lisibilité.
 
-### lors de l'utilisation du mode "comme IGN" avec les cartes en arrière plan les éléments suivants sont désactivés
+![ign-vs-enduro](https://user-images.githubusercontent.com/83398215/183852416-0b86562e-bd08-48c4-9aba-a6ea5226bb12.jpg)
+
+lors de l'utilisation du mode "**comme IGN**" avec les cartes en arrière plan les éléments suivants sont désactivés
 - ruisseau / rivière
 - points au sol sauf **barrières**
 - textes
 - courbes de niveau
 
 les niveaux d'apparition des éléments sont synchronisés avec celui des cartes.
+
+![ign_stream](https://user-images.githubusercontent.com/83398215/183852745-48b1a5ce-3654-40be-84c3-5beee01c83e2.jpg)
 
 # mode **moins détaillé**
 pour une utilisation "routière" (n'apparait pas pour le profil **enduro**)
@@ -47,13 +52,17 @@ pour une utilisation "routière" (n'apparait pas pour le profil **enduro**)
 
 # mode **en cas de carte arrière plan**
 disponible dans les 3 profils<br>
-- ajoute un "sous lignage" sombre aux chemins pour les rendre plus visible sur imagerie sattelitaire
+- ajoute un "sous lignage" sombre aux chemins pour les rendre plus visible sur imagerie satellitaire
 - bascule les sentiers en gris clair pour la lisibilité
 - couleurs adaptées pour divers éléments
 
+![arriere_plan](https://user-images.githubusercontent.com/83398215/183853121-05c0099b-0d71-4eea-86d8-ed5c2b5c5f75.jpg)<br>
 (la lisibilité est améliorée pour les texte en basculant sur le mode nuit )
 
 # mode **nuit**
 pour économiser de la batterie avec un écran OLED
 - adapte les couleurs de divers éléments
 - désactive certains éléments
+
+![nuit](https://user-images.githubusercontent.com/83398215/183854484-0e1a4568-ddf1-415a-a307-6a3672db62eb.jpg)
+
