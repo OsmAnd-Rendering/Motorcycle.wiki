@@ -20,19 +20,22 @@ copiez les <b>3 fichiers de routage</b> dans le dossier "<b>routing</b>" sous "<
 (mêmes remarques qu'au dessus quand au remplacement d'anciennes versions déjà existantes ...)<br>
 
 le lien pour télécharger le routage 
-<a href="https://github.com/OsmAnd-Rendering/Motorcycle/blob/routing/gros_trail.xml" >gros_trail</a>
+<a href="https://github.com/OsmAnd-Rendering/Motorcycle/blob/main/gros_trail.xml" >gros_trail</a>
 <br>
 le lien pour télécharger le routage 
-<a href="https://github.com/OsmAnd-Rendering/Motorcycle/blob/routing/petit_trail.xml" >petit_trail</a>
+<a href="https://github.com/OsmAnd-Rendering/Motorcycle/blob/main/petit_trail.xml" >petit_trail</a>
 <br>
 le lien pour télécharger le routage 
-<a href="https://github.com/OsmAnd-Rendering/Motorcycle/blob/routing/enduro.xml" >enduro</a>
+<a href="https://github.com/OsmAnd-Rendering/Motorcycle/blob/main/enduro.xml" >enduro</a>
 <br>
-<div class="separator" style="clear: both;"><a href="https://1.bp.blogspot.com/-WsTN_IACzgw/YB1tEnebQZI/AAAAAAAAEdY/x0OgV2GC29k6a-CLtU9jx5Z7qtqIN_IfgCLcBGAsYHQ/s463/routing.png" style="display: block; padding: 1em 0px; text-align: left;"><img alt="" data-original-height="353" data-original-width="463" src="https://1.bp.blogspot.com/-WsTN_IACzgw/YB1tEnebQZI/AAAAAAAAEdY/x0OgV2GC29k6a-CLtU9jx5Z7qtqIN_IfgCLcBGAsYHQ/w400-h305/routing.png" width="400" height="305" border="0"></a></div><br>
-affectez à chaque profil le routage dédié<br><br>
-<div class="separator" style="clear: both;"><a href="https://1.bp.blogspot.com/-nwjhq6CkpUw/YB1tiHnPKEI/AAAAAAAAEdg/OYQxEb79QBcmiNdAKwGCRV3b4vwY3AoSQCLcBGAsYHQ/s0/navigation1.png" style="display: block; padding: 1em 0px; text-align: left;"><img alt="" data-original-height="212" data-original-width="342" src="https://1.bp.blogspot.com/-nwjhq6CkpUw/YB1tiHnPKEI/AAAAAAAAEdg/OYQxEb79QBcmiNdAKwGCRV3b4vwY3AoSQCLcBGAsYHQ/w400-h248/navigation1.png" width="400" height="248" border="0"></a></div><div class="separator" style="clear: both;"><a href="https://1.bp.blogspot.com/-QWUbLI80Bi4/YB1tiwf1JII/AAAAAAAAEdk/w0QucdLKOasAtrR-LZDsx9dN75bizyqiQCLcBGAsYHQ/s0/navigation2.png" style="display: block; padding: 1em 0px; text-align: left;">
-<br>
- <img alt="" data-original-height="954" data-original-width="356" src="https://1.bp.blogspot.com/-QWUbLI80Bi4/YB1tiwf1JII/AAAAAAAAEdk/w0QucdLKOasAtrR-LZDsx9dN75bizyqiQCLcBGAsYHQ/s16000/navigation2.png" border="0"></a></div><p><br></p></div>
+
+<img src="https://1.bp.blogspot.com/-WsTN_IACzgw/YB1tEnebQZI/AAAAAAAAEdY/x0OgV2GC29k6a-CLtU9jx5Z7qtqIN_IfgCLcBGAsYHQ/w400-h305/routing.png" width="400" height="305" border="0">
+
+affectez à chaque profil le routage dédié<br>
+
+<img src="https://1.bp.blogspot.com/-nwjhq6CkpUw/YB1tiHnPKEI/AAAAAAAAEdg/OYQxEb79QBcmiNdAKwGCRV3b4vwY3AoSQCLcBGAsYHQ/w400-h248/navigation1.png" width="400" height="248" border="0"><br>
+
+<img src="https://1.bp.blogspot.com/-QWUbLI80Bi4/YB1tiwf1JII/AAAAAAAAEdk/w0QucdLKOasAtrR-LZDsx9dN75bizyqiQCLcBGAsYHQ/s16000/navigation2.png" border="0"><br>
  
 configurez pour chacun des 3 profils créés ces options<br>
 <br>
