@@ -10,5 +10,5 @@
 🇫🇷  [le fichier render.xml](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AB%F0%9F%87%B7--rendering)<br>
 🇬🇧  [styling](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AC%F0%9F%87%A7--Rendering)
 
-🇫🇷  [le routage](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/Routing)<br>
+🇫🇷  [le routage](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AB%F0%9F%87%B7--Routing)<br>
 🇬🇧  [Routing](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AC%F0%9F%87%A7--Routing)
