@@ -1,6 +1,6 @@
 # fonctionnement
-3 modes sont automatiquement appliqués à 3 types de profils OsmAnd<br>
-ces 3 modes jouent sur les couleurs des chemins et leur représentation
+3 modes sont automatiquement appliqués selon le type de profils OsmAnd<br>
+ces 3 modes jouent sur les couleurs des chemins et leur représentation.
 
 les 3 profils fournis dans le fichier d'installation sont pré-configurés comme ceci
 - piéton pour le profil **enduro**
