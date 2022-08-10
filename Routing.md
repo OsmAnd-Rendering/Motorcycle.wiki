@@ -1,9 +1,9 @@
 je suis parti du fichier routing.xml utilisé par OsmAnd pour tous ses profils par défaut et proposé **[ici](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml)**
 
 j'ai conservée uniquement la partie concernant l'auto que j'ai adaptée pour 3 usages
-* moto lourde (pneus très routier)
-* moto légère "trail" (pneus 50/50)
-* moto d'enduro
+* **moto lourde** (pneus très routier)
+* **moto légère** "trail" (pneus 50/50)
+* **moto d'enduro**
 
 pour suivre les catégories de chemins définies dans le style d'affichage.
 
@@ -20,7 +20,7 @@ est dans ce bloc qui englobe tous les autres blocs décris après.
 </routingProfile>
 ```
 
-au début de ce bloc les options dans le menu "guidage" du profil auquel sera affecté ce routage, comme ici "pas de chemins" du routage gros trail
+au début de ce bloc les options dans le menu "**Paramètres de guidage**" puis ""**Paramètres de l'itinéraire**" et enfin "**Eviter les routes**" du profil auquel sera affecté ce routage, comme ici "**pas de chemins**" du routage gros trail
 
 `		<parameter id="avoid_track" name="pas de chemins" description="evite les chemins" type="boolean" default="false"/>`
 
@@ -28,7 +28,7 @@ qui se traduit comme ça à l'utilisation<br>
 
 ![no_chemins](https://user-images.githubusercontent.com/83398215/181760799-216d011a-6373-4f8d-8903-1a252acb67b3.png)
 
-et renvoi au bloc "avoid_track" du bloc "priority" (voir plus loin)
+et renvoi au bloc "**avoid_track**" du bloc "**priority**" (voir plus loin)
 ```
 			<if param="avoid_track">
 				<select value="0" t="ford" v="yes"/>
@@ -78,7 +78,7 @@ sert peu en usage tout terrain, j'ai laissé des valeurs moyennes basées sur mo
 ## le bloc "priority"
 est le plus important de tous pour le choix des chemins avec ses sous-blocs
 
-en premier la définition des "routes" avec pour chaque élément un chiffre compris entre 0 et 1 et au delà de 1, si "1" le moteur de calcul de routage n'applique pas de pénalité, si 0 le moteur évitera cet élément, si supérieur à 1 l'élément sera préféré (je vous renvoi à l'aide incluse dans le fichier de routage d' OsmAnd)<br>
+en premier la définition des "routes" avec pour chaque élément un chiffre compris entre **0** et **1** et **au delà de 1**, si "**1**" le moteur de calcul de routage n'applique pas de pénalité, si **0** le moteur évitera cet élément, si **supérieur à 1** l'élément sera préféré (je vous renvoi à l'aide incluse dans le fichier de routage d' OsmAnd)<br>
 ici pour "gros trail"
 ```
 			<select value="0.1" t="highway" v="motorway"/>
