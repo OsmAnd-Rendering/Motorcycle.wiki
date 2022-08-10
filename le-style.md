@@ -66,3 +66,10 @@ pour économiser de la batterie avec un écran OLED
 
 ![nuit](https://user-images.githubusercontent.com/83398215/183854484-0e1a4568-ddf1-415a-a307-6a3672db62eb.jpg)
 
+## cacher difficulté
+accessible en bas menu "**Paramétrer la carte**"
+- supprime les points de couleurs sur les sentiers représentant la difficulté.
+
+## cacher balisages
+accessible en bas menu "**Paramétrer la carte**"
+- supprime les surlignages des itinéraires rando / VTT et leurs icones.
