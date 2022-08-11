@@ -1,3 +1,5 @@
+<img src="image.png" width="200" height="100">
+
 Some of these words <ins>will be underlined</ins>.
 
 > :warning: **Warning:** Do not push the big red button.
