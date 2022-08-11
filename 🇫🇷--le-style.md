@@ -12,6 +12,8 @@ les courbes de niveau et l'ombrage du terrain apparaissent au zoom 200m (si le z
 ## le profil **enduro**
 - pour **le profil enduro** tous les chemins sont en trait continu vert foncé, les pistes restent en marron, seuls les sentiers sont en pointillés noir.
 
+<img src="https://user-images.githubusercontent.com/83398215/183846520-f4b2280c-8031-4b98-9402-72fd26558cca.jpg" width="400" >
+
 ![detail](https://user-images.githubusercontent.com/83398215/183846520-f4b2280c-8031-4b98-9402-72fd26558cca.jpg)
 
 ## le profil **petit trail**
