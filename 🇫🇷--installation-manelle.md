@@ -9,7 +9,8 @@ pour vous simplifier la vie configurez <b>OSMand </b>comme suit pour mettre tous
 OsmAnd et ses dossiers se trouve maintenant au premier niveau de votre "<b>Mémoire de stockage interne</b>" pour Android<br>
 (<b>Android/obb/net.osmand.xxxx</b>) et le dossier "<b>rendering</b>" pour mettre les styles est au niveau en dessous ;) .
 
-<b>NOTE</b>: si vous mettez le fichier à jour sur une version précédente ... <b>ATTENTION</b> vous devez supprimer l'ancien avant de copier le nouveau et pire si comme moi vous avez un <b>Samsung</b> avec Android 12 vous devrez après avoir supprimé l'ancien fichier repasser en mode USB charge avant de revenir en mode USB partage de fichier ...
+<b>NOTE</b>: si vous mettez le fichier à jour sur une version précédente ... <br>
+<b>ATTENTION</b> vous devez supprimer l'ancien avant de copier le nouveau et pire si comme moi vous avez un <b>Samsung</b> avec Android 12 vous devrez après avoir supprimé l'ancien fichier repasser en mode USB charge avant de revenir en mode USB partage de fichier ...
 
 créez 3 profils dans OSMAND <span style="font-size: small;"><span style="font-weight: normal;">(inutile si vous avez pris les sauvegardes proposées au dessus)
 - créez le premier en clonant le profil "**en voiture**" standard et nommez le "**gros trail**"
