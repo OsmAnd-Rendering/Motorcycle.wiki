@@ -1,15 +1,15 @@
 I started from the routing.xml file used by OsmAnd for all its default profiles and proposed **[here](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml)* *
 
 I kept only the part concerning the car that I adapted for 3 uses
-* **heavy motorcycle** (very road tires)
-* **light motorcycle** "trail" (50/50 tires)
+* **heavy trailbike** (very road tires)
+* **light trailbike** (50/50 tires)
 * **enduro bike**
 
-to follow the path categories defined in the display style.
+to follow the tracks categories defined in the rendering style.
 
 among the important parameters, **` <attribute name="heuristicCoefficient" value="7.0" /> `** greatly affects the speed of calculation of a route on the one hand and on its "compliance" with the criteria expressed then (of course it's inversely proportional!!! <br>
 the higher it is, the less "accurate" the results are in relation to an ideal time/distance between 2 points.)<br>
-it's quite theoretical and in my tests I haven't found anything really "shocking" when it comes to the choice of paths (which interests me in the first place)<br>
+it's quite theoretical and in my tests I haven't found anything really "shocking" when it comes to the choice of tracks (which interests me in the first place)<br>
 here the value **7.0** presents a good compromise speed of calculation/choice of paths, you can experiment with other values ​​at will.
 
 ## the "routing" part
@@ -20,13 +20,13 @@ is in this block which includes all the other blocks described below.
 </routingProfile>
 ```
 
-at the beginning of this block the options in the menu "**Guidance parameters**" then ""**Route parameters**" and finally "**Avoid roads**" of the profile to which this routing will be assigned , like here "**no paths**" from big trail routing
+at the beginning of this block the options in the menu "**Navigation settings**" then ""**Route parameters**" and finally "**Avoid roads**" of the profile to which this routing will be assigned , like here "**pas de chemins**" from "gros_trail" routing
 
-` <parameter id="avoid_track" name="no tracks" description="avoid tracks" type="boolean" default="false"/>`
+` <parameter id="avoid_track" name="pas de chemin" description="avoid tracks" type="boolean" default="false"/>`
 
 which translates like this in use<br>
 
-![no_paths](https://user-images.githubusercontent.com/83398215/181760799-216d011a-6373-4f8d-8903-1a252acb67b3.png)
+![routing1](https://user-images.githubusercontent.com/83398215/184111233-15bd8437-e7db-49c0-8d5d-761ea37b10e8.png)
 
 and reference to the "**avoid_track**" block of the "**priority**" block (see below)
 ```
@@ -56,8 +56,8 @@ and reference to the "**avoid_track**" block of the "**priority**" block (see be
 </if>
 ```
 where each **value="0"** disallows use for routing.<br>
-it's quite paradoxical in a routing dedicated to paths to only want to drive on the road..<br>
-but following the request of a user who travels a lot and who found that my routing made him go through very small magnificent roads that no other GPS ever borrows, he asked me to make this option to be able to go through these routes without taking paths in case of fatigue on his part, the most surprising thing is that it works by sometimes taking very short stretches of paths otherwise the calculation will fail.
+it's quite paradoxical in a routing dedicated to tracks to only want to drive on the road..<br>
+but following the request of a user who travels a lot and who found that my routing made him go through very small magnificent roads that no other GPS ever borrows, he asked me to make this option to be able to go through these routes without taking tracks in case of tiredness on his part, the most surprising thing is that it works by sometimes taking very short stretches of tracks otherwise the calculation will fail.
 
 ## the "access" block
 ```
