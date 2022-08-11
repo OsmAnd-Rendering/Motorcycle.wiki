@@ -67,14 +67,14 @@ to save battery with an OLED screen
 
 <img src="https://user-images.githubusercontent.com/83398215/183854484-0e1a4568-ddf1-415a-a307-6a3672db62eb.jpg" width="400" >
 
-## cacher difficulté
+## cacher difficulté<br>
 (hide difficulty)
-accessible at the bottom of the "**Configure the map**" menu
+accessible at the bottom of the "**Map rendering**" menu
 - removes the colored dots on the paths representing the difficulty.
 
-## cacher balisages
+## cacher balisages<br>
 (hide markups)
-accessible at the bottom of the "**Configure the map**" menu
+accessible at the bottom of the "**Map rendering**" menu
 - remove the highlighting of hiking / mountain biking routes and their icons.
 
 
