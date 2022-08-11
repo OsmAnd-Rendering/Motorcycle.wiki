@@ -1,3 +1,5 @@
+Some of these words <ins>will be underlined</ins>.
+
 > :warning: **Warning:** Do not push the big red button.
 
 > :memo: **Note:** Sunrises are beautiful.
