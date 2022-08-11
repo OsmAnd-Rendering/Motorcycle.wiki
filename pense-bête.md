@@ -1,5 +1,12 @@
+> :warning: **Warning:** Do not push the big red button.
+
+> :memo: **Note:** Sunrises are beautiful.
+
+> :bulb: **Tip:** Remember to appreciate the little things in life.
+
 ## engine_v1 false = OpenGL
 mise en oeuvre
+
 ```
 			<switch minzoom="10"  >
 				<case tag="waterway" value="river" />
