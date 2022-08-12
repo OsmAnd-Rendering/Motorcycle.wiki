@@ -20,3 +20,5 @@ mise en oeuvre
 ```
 
 l'OpenGL ne fonctionne pas dans la version F-droid
+
+# gros trail, ne PAS activer le routage 2 phases ... (que de la route)
