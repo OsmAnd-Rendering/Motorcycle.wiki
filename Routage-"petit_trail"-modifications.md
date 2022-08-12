@@ -89,4 +89,45 @@ c'est ici que sont "hiérarchisés" les chemins
 				<select value="0.50" t="highway" v="track"/><!--chemins non taggés-->
 			</if>
 ```
-lorsque vous résidez(ou séjournez) dans une région dont une grosse partie des chemins sont restés **sans précisions particulières** dans OpenStreetMap<br>
+:warning: lorsque vous résidez(ou séjournez) dans une région dont une grosse partie des chemins sont restés **sans précisions particulières** dans OpenStreetMap<br>
+la valeur "**0.5**" attribuée aux chemins sans précisions (la dernière ligne du sous bloc `<select value="0.50" t="highway" v="track"/>`) va s'appliquer par opposition à la valeur qui lui est attribuée lorsque le switch n'est pas activée "**2**"
+
+> :bulb: si vous trouvez que le calcul prend trop de route (à cause d'une différence entre valeurs des routes et celle de "track" trop faible)<br>
+**augmentez la valeur de "track"**<br>
+ou plus simplement désactivez le switch "**trie les chemins**"
+
+lorsque le switch "**trie les chemins**" est inactif, c'est la fin du bloc `priority`qui s'applique
+```
+			<select value="2" t="ford" v="yes"/>
+			<select value="2" t="surface" v="mud"/>
+			<select value="2" t="surface" v="grass"/>
+			<select value="2" t="surface" v="sand"/>
+			<select value="2" t="surface" v="dirt"/>
+			<select value="2" t="surface" v="earth"/>
+			<select value="2" t="surface" v="unpaved"/>
+			<select value="2" t="surface" v="ground"/>
+			<select value="2" t="tracktype" v="grade5"/>
+			<select value="2" t="tracktype" v="grade4"/>
+			<select value="2" t="surface" v="compacted"/>
+			<select value="2" t="surface" v="gravel"/>
+			<select value="2" t="surface" v="pebblestone"/>
+			<select value="2" t="surface" v="paved"/>
+			<select value="2" t="surface" v="paving_stones"/>
+			<select value="2" t="tracktype" v="grade3"/>
+			<select value="2" t="surface" v="fine_gravel"/>
+			<select value="2" t="surface" v="asphalt"/>
+			<select value="2" t="surface" v="concrete"/>
+			<select value="2" t="tracktype" v="grade2"/>
+			<select value="2" t="tracktype" v="grade1"/>
+			<select value="2" t="highway" v="track"/><!--chemins non taggés-->
+
+			<select value="0"/>
+		</way>
+```
+tout est au même niveau de priorité<br>
+rien n'est ajouté ou enlevé, mais la proportion de chemins dont la "qualité", la "surface", sont inconnues va beaucoup augmenter
+- avantage, vous ne ratez aucun chemins et le calcul est très rapide
+- inconvénient, vous ne savez pas sur quoi vous allez rouler (boue, sable etc)
+
+voilà pour la partie "tuning" du routage de "petit_trail"<br>
+si vous trouvez de meilleures valeurs, n'hésitez pas à en faire profiter tout le monde en partageant votre résultat :)
