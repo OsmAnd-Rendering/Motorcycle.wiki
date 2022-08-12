@@ -41,7 +41,7 @@ qui interdit tout autre way que celles incluses plus haut (pour éviter du routa
 - les sentiers (single track ou "path" dans Osm) ne seront jamais inclus dans le calcul (à moins d'être mal renseigné dans Osm)
 - les footway (sentier pour pédestre) ne sont pas inclus
 - les pistes cyclable non plus
-- tous ce qui est précisé mtb:scale [échelle difficulté VTT](https://wiki.openstreetmap.org/wiki/FR:Key:mtb:scale) au delà de 1 sera ignoré pour le calcul<br> *même si les mtb:scale sont censées s'appliquer uniquement aux sentiers*
+- tout ce qui est précisé mtb:scale [échelle difficulté VTT](https://wiki.openstreetmap.org/wiki/FR:Key:mtb:scale) au delà de 1 sera ignoré pour le calcul<br> *même si les mtb:scale sont censées s'appliquer uniquement aux sentiers*
 
 # priority
 au début du bloc les routes goudronnées, n'y touchez pas sinon vous prendrez moins de chemins lors des calculs
