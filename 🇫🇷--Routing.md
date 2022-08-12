@@ -128,3 +128,5 @@ interdit ou pénalise en fonction d'éléments présents dans osm et listés dan
 
 ## le bloc "penalty_transition"
 ne présente pas d'intérêt pour notre usage (voir doc dans le fichier routing.xml d' OsmAnd)
+
+# des infos pour modifier le routage [peti_trail](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/Routage-%22petit_trail%22-modifications)
