@@ -91,7 +91,7 @@ c'est ici que sont "hiérarchisés" les chemins
 				<select value="0.50" t="highway" v="track"/><!--chemins non taggés-->
 			</if>
 ```
-:warning: lorsque vous résidez(ou séjournez) dans une région dont une grosse partie des chemins sont restés **sans précisions particulières** dans OpenStreetMap<br>
+:warning: lorsque vous résidez (ou séjournez) dans une région dont une grosse partie des chemins sont restés **sans précisions particulières** dans OpenStreetMap<br>
 la valeur "**0.5**" attribuée aux chemins sans précisions (la dernière ligne du sous bloc `<select value="0.50" t="highway" v="track"/>`) va s'appliquer par opposition à la valeur qui lui est attribuée lorsque le switch n'est pas activée "**2**"
 
 > :bulb: si vous trouvez que le calcul prend trop de route (à cause d'une différence entre valeurs des routes et celle de "track" trop faible)<br>
