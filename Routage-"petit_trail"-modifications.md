@@ -1,9 +1,9 @@
 Dans l'ordre en partant du début du fichier les paramètres modifiables pour influer sur le calcul
 > - `	<attribute name="heuristicCoefficient" value="7.0" />` indice de "pifométrie" <br>*(plus il est bas plus le calcul respecte les instructions du fichier, mais plus le calcul sera lent)*
 
-> - `	<routingProfile name="petit_trail" baseProfile="car" restrictionsAware="true" minSpeed="10" defaultSpeed="50.0" maxSpeed="120.0" sharpTurn="" slightTurn="" roundaboutTurn="" followSpeedLimitations="false" onewayAware="true">`<br> *(testez d'autres valeurs, sachant qu'elles seront écrasées par celle du réglage du profil OsmAnd)
+> - `	<routingProfile name="petit_trail" baseProfile="car" restrictionsAware="true" minSpeed="10" defaultSpeed="50.0" maxSpeed="120.0" sharpTurn="" slightTurn="" roundaboutTurn="" followSpeedLimitations="false" onewayAware="true">`<br> *(testez d'autres valeurs, sachant qu'elles seront écrasées par celle du réglage du profil OsmAnd)*
 
-# "access"
+# access
 **ce qui ne sera pas inclus dans les calculs de routage à cause de value="-1"**
 ```
 		<way attribute="access">
