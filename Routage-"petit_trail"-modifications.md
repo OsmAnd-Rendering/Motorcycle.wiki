@@ -133,3 +133,11 @@ rien n'est ajouté ou enlevé, mais la proportion de chemins dont la "qualité",
 
 voilà pour la partie "tuning" du routage de "petit_trail"<br>
 si vous trouvez de meilleures valeurs, n'hésitez pas à en faire profiter tout le monde en partageant votre résultat :)
+
+# exemples
+dans une zone avec la majorité des chemins sans précisions.
+fichier original **sans** "trie les chemins" | fichier original **avec** "trie les chemins"| fichier modifié 1.5 pour track
+| :----------------------------: | :----------------------------: | :----------------------------: |
+<img src="https://user-images.githubusercontent.com/83398215/184316535-4a451af3-c2d9-4a95-b772-6297e96f69cb.png" width=200> | <img src="https://user-images.githubusercontent.com/83398215/184317973-d7b2bd75-70e6-4be9-af13-43a14e18006c.png" width=200> |<img src="https://user-images.githubusercontent.com/83398215/184318068-caee7a1e-ce6d-4b12-b295-22db7c817a37.png" width=200> 
+
+
