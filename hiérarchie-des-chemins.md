@@ -13,7 +13,7 @@ ces catégories sont utilisées pour représenter visuellement les chemins dans 
 et dans chacun des 3 routages
 
 ## chemins "faciles" en marron
-ce sont les "tags" OpenstreetMap suivants
+ce sont les tags que le routage "**gros_trail**" va utiliser en priorité pour vous faire passer
 - "surface" "unhewn_cobblestone"
 - "surface" "paved"
 - "surface" "paving_stones"
@@ -25,3 +25,31 @@ ce sont les "tags" OpenstreetMap suivants
 - "surface" "concrete"
 - "tracktype" "grade2"
 - "tracktype" "grade1"
+
+## chemins "faciles mais moins porteur" marrons pointillés 
+chemins considérés comme praticables par le routage "**gros_trail**" avec une priorité plus faible
+- "surface" "rock"
+- "surface" "compacted"
+- "surface" "gravel"
+- "surface" "pebblestone"
+- "surface" "cobblestone"
+- "tracktype" "grade3"
+
+## chemins "**selon météo**" en vert continu
+chemins qui peuvent être compliqués à rouler avec un "gros_trail" quand les conditions météo sont mauvaises
+- "tracktype" "grade4"
+
+## chemins "sol nu"" en vert pointillé
+chemins sans apport de matériaux, tracés à même le sol<br>
+selon la région et la période de l'année ils peuvent être plus ou moins praticables avec une moto lourde en pneus routiers.
+- "ford" v="yes"/>
+- "smoothness" v="very_horrible"/>
+- "smoothness" v="horrible"/>
+- "surface" "mud"
+- "surface" "grass"
+- "surface" "sand"
+- "surface" "dirt"
+- "surface" "earth"
+- "surface" "unpaved"
+- "surface" "ground"
+- "tracktype" "grade5"
