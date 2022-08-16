@@ -42,9 +42,9 @@ chemins qui peuvent être compliqués à rouler avec un "gros_trail" quand les c
 ## chemins "sol nu"" en vert pointillé
 chemins sans apport de matériaux, tracés à même le sol<br>
 selon la région et la période de l'année ils peuvent être plus ou moins praticables avec une moto lourde en pneus routiers.
-- "ford" v="yes"/>
-- "smoothness" v="very_horrible"/>
-- "smoothness" v="horrible"/>
+- "ford" "yes"/>
+- "smoothness" "very_horrible"/>
+- "smoothness" "horrible"/>
 - "surface" "mud"
 - "surface" "grass"
 - "surface" "sand"
