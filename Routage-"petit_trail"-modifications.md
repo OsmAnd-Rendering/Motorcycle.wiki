@@ -104,8 +104,12 @@ c'est ici que sont "hiérarchisés" les chemins, vous devez commencer par l'attr
 				<select value="1.5" t="highway" v="track"/><!--chemins non taggés-->
 			</if>
 ```
+ici la dernière ligne donne la vitesse de l'élément suivante au moteur de calcul (depuis le bloc speed) 20 * 1.5 =30<br>
+et les lignes précédentes (depuis le bloc speed) 45 * 2=90<br>
+les chemins sans précisions sont défavorisés d'un facteur de 3 par rapport aux pistes
+
 :warning: lorsque vous résidez (ou séjournez) dans une région dont une grosse partie des chemins sont restés **sans précisions particulières** dans OpenStreetMap<br>
-la valeur "**1.5**" attribuée aux chemins sans précisions (la dernière ligne du sous bloc `<select value="1.50" t="highway" v="track"/>`) va s'appliquer par opposition à la valeur qui lui est attribuée lorsque le switch n'est pas activée "**2**"
+la valeur "**1.5**" attribuée aux chemins sans précisions (la dernière ligne du sous bloc `<select value="1.50" t="highway" v="track"/>`) va s'appliquer par opposition à la valeur qui lui est attribuée lorsque le switch n'est pas activée "**5**"
 
 > :bulb: si vous trouvez que le calcul prend trop de route (à cause d'une différence entre valeurs des routes et celle de "track" trop faible)<br>
 **augmentez la valeur de "track"**<br>
@@ -113,28 +117,7 @@ ou plus simplement désactivez le switch "**trie les chemins**"
 
 lorsque le switch "**trie les chemins**" est inactif, c'est la fin du bloc `priority`qui s'applique
 ```
-			<select value="2" t="ford" v="yes"/>
-			<select value="2" t="surface" v="mud"/>
-			<select value="2" t="surface" v="grass"/>
-			<select value="2" t="surface" v="sand"/>
-			<select value="2" t="surface" v="dirt"/>
-			<select value="2" t="surface" v="earth"/>
-			<select value="2" t="surface" v="unpaved"/>
-			<select value="2" t="surface" v="ground"/>
-			<select value="2" t="tracktype" v="grade5"/>
-			<select value="2" t="tracktype" v="grade4"/>
-			<select value="2" t="surface" v="compacted"/>
-			<select value="2" t="surface" v="gravel"/>
-			<select value="2" t="surface" v="pebblestone"/>
-			<select value="2" t="surface" v="paved"/>
-			<select value="2" t="surface" v="paving_stones"/>
-			<select value="2" t="tracktype" v="grade3"/>
-			<select value="2" t="surface" v="fine_gravel"/>
-			<select value="2" t="surface" v="asphalt"/>
-			<select value="2" t="surface" v="concrete"/>
-			<select value="2" t="tracktype" v="grade2"/>
-			<select value="2" t="tracktype" v="grade1"/>
-			<select value="2" t="highway" v="track"/><!--chemins non taggés-->
+			<select value="5" t="highway" v="track"/><!--chemins -->
 
 			<select value="0"/>
 		</way>
