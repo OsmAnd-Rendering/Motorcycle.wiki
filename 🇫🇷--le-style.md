@@ -1,6 +1,8 @@
 # fonctionnement
 3 modes sont automatiquement appliqués selon le type de profils OsmAnd<br>
-ces 3 modes jouent sur les couleurs des chemins et leur représentation. **[les chemins](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/hi%C3%A9rarchie-des-chemins)**, **[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers)**
+ces 3 modes jouent sur les couleurs des chemins et leur représentation. <br>
+**[les chemins](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/hi%C3%A9rarchie-des-chemins)**<br>
+**[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers)**
 
 les 3 profils fournis dans le fichier d'installation sont pré-configurés comme ceci
 - piéton pour le profil **enduro**
