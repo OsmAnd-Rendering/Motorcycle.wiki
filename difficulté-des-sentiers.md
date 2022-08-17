@@ -13,7 +13,8 @@ ce sont les tags suivants qui vont être utilisés par le routage "**enduro**"
 - "mtb:scale" "1"
 - "sac_scale" "hiking"
 
-# sentiers "difficiles" points rouges (peut nécessiter de pousser le moto ...)
+# sentiers "difficiles" points rouges 
+(peut nécessiter de pousser le moto ...)
 - "mtb:scale" "2"
 - "mtb:scale" "3"
 - "sac_scale" "mountain_hiking"
