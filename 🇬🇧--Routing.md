@@ -7,10 +7,13 @@ I kept only the part concerning the car that I adapted for 3 uses
 
 to follow the tracks categories defined in the rendering style.
 
-among the important parameters, **` <attribute name="heuristicCoefficient" value="7.0" /> `** greatly affects the speed of calculation of a route on the one hand and on its "compliance" with the criteria expressed then (of course it's inversely proportional!!! <br>
+among the important parameters, **` <attribute name="heuristicCoefficient" value="3.4" /> `** greatly affects the speed of calculation of a route on the one hand and on its "compliance" with the criteria expressed then (of course it's inversely proportional!!! <br>
 the higher it is, the less "accurate" the results are in relation to an ideal time/distance between 2 points.)<br>
-it's quite theoretical and in my tests I haven't found anything really "shocking" when it comes to the choice of tracks (which interests me in the first place)<br>
-here the value **7.0** presents a good compromise speed of calculation/choice of paths, you can experiment with other values ​​at will.
+what i found while testing
+- the higher the number, the faster the calculation (from several minutes to a few seconds between 1.4 and 7.0)
+- the higher the number, the more the result of the calculation differs between my phone and my emulator (10% for a value of 7.0)
+- the higher the number, the more "aberrations" such as a pedestrian walkway or part of cycleway appear
+here the value **3.4** presents a good compromise speed of calculation/choice of paths, you can experiment with other values at will.
 
 ## the "routing" part
 is in this block which includes all the other blocks described below.
@@ -30,34 +33,12 @@ which translates like this in use<br>
 
 and reference to the "**avoid_track**" block of the "**priority**" block (see below)
 ```
-<if param="avoid_track">
-<select value="0" t="ford" v="yes"/>
-<select value="0" t="surface" v="mud"/>
-<select value="0" t="surface" v="grass"/>
-<select value="0" t="surface" v="sand"/>
-<select value="0" t="surface" v="dirt"/>
-<select value="0" t="surface" v="earth"/>
-<select value="0" t="surface" v="unpaved"/>
-<select value="0" t="surface" v="ground"/>
-<select value="0" t="tracktype" v="grade5"/>
-<select value="0" t="tracktype" v="grade4"/>
-<select value="0" t="surface" v="compacted"/>
-<select value="0" t="surface" v="gravel"/>
-<select value="0" t="surface" v="pebblestone"/>
-<select value="0" t="surface" v="paved"/>
-<select value="0" t="surface" v="paving_stones"/>
-<select value="0" t="tracktype" v="grade3"/>
-<select value="0.2" t="surface" v="fine_gravel"/>
-<select value="1" t="surface" v="asphalt"/>
-<select value="0.8" t="surface" v="concrete"/>
-<select value="0" t="tracktype" v="grade2"/>
-<select value="0.3" t="tracktype" v="grade1"/>
-<select value="0" t="highway" v="track"/><!--paths without tags-->
-</if>
+			<if param="avoid_track">
+				<select value="0.55" t="tracktype" v="grade2"/>
+				<select value="0.6" t="tracktype" v="grade1"/>
+			</if>
 ```
-where each **value="0"** disallows use for routing.<br>
-it's quite paradoxical in a routing dedicated to tracks to only want to drive on the road..<br>
-but following the request of a user who travels a lot and who found that my routing made him go through very small magnificent roads that no other GPS ever borrows, he asked me to make this option to be able to go through these routes without taking tracks in case of tiredness on his part, the most surprising thing is that it works by sometimes taking very short stretches of tracks otherwise the calculation will fail.
+where each **value="..."** set preference for routing.<br>
 
 ## the "access" block
 ```
@@ -67,61 +48,32 @@ but following the request of a user who travels a lot and who found that my rout
 <select value="-1" t="smoothness" v="impassable"/>
 <select value="-1" t="highway" v="path"/>
 ```
-defined by yes (1) or no (-1) access and will not be taken into account for guidance. (the ifs allow a choice relative to an option defined at the beginning)
+defined by yes (1) or no (-1) access and consideration for guidance. (the if allow a choice relative to an option defined at the beginning)<br>
+put here all the ways (roads, paths, trails) or tags that you don't want to take.<br>
+it is here that it decides the respect or not of the prohibitions, with `<if>` for the "private".
 
 ## the "oneway" block
 is taken from the default OsmAnd, unless you want to drive against the direction, no need to modify it.
 
 ## the "speed" block
-is of little use in off-road use, I left average values ​​based on my experience (you can modify them to see)
+allows you to obtain the most realistic ETA (estimated time to arrive) possible
+
+**BUT ESPECIALLY** makes it possible to define the basic hierarchy of choice of the paths to be taken by the calculation, the fastest always being the first choice of the engine.
 
 ## the "priority" block
-is the most important of all for the choice of paths with its sub-blocks
+is the most important of all for the choice of paths with its sub-blocks.
 
-first the definition of the "routes" with for each element a number between **0** and **1** and **beyond 1**, if "**1**" the calculation engine of routing does not apply a penalty, if **0** the engine will avoid this element, if **greater than 1** the element will be preferred (I refer you to the help included in the OsmAnd routing file )<br>
-here for "big trail"
-```
-<select value="0.1" t="highway" v="motorway"/>
-<select value="0.1" t="highway" v="motorway_link"/>
-<select value="0.15" t="highway" v="trunk"/>
-<select value="0.15" t="highway" v="trunk_link"/>
-<select value="0.15" t="highway" v="primary"/>
-<select value="0.15" t="highway" v="primary_link"/>
-<select value="0.2" t="highway" v="secondary"/>
-<select value="0.2" t="highway" v="secondary_link"/>
-<select value="0.25" t="highway" v="tertiary"/>
-<select value="0.25" t="highway" v="tertiary_link"/>
-<select value="0.3" t="highway" v="unclassified"/>
-<select value="0.3" t="highway" v="road"/>
-<select value="0.3" t="highway" v="service"/>
-<select value="0.3" t="highway" v="residential"/>
-<select value="0.1" t="highway" v="living_street"/>
+the choice of paths by the engine is done like this<br>
+max profile speed divided by track speed (defined in the "speed" block) x priority given in this block<br>
+- max profile speed =90
+- speed tracktype grade1 =45
+- priority tracktype grade1 =2 (a higher value will have no effect)
+with roads whose priority is very low (from 0.2 to 0.5) the paths which have the tag "tracktype=grade1" are favored to the maximum
 
-<select value="0.1" t="ford" v="yes"/>
-<select value="0.05" t="surface" v="mud"/>
-<select value="0.05" t="surface" v="grass"/>
-<select value="0.05" t="surface" v="sand"/>
-<select value="0.1" t="surface" v="dirt"/>
-<select value="0.1" t="surface" v="earth"/>
-<select value="0.1" t="surface" v="unpaved"/>
-<select value="0.1" t="surface" v="ground"/>
-<select value="0.1" t="tracktype" v="grade5"/>
-<select value="0.2" t="tracktype" v="grade4"/>
-<select value="2.8" t="surface" v="compacted"/>
-<select value="2.8" t="surface" v="gravel"/>
-<select value="2.8" t="surface" v="pebblestone"/>
-<select value="2.8" t="surface" v="paved"/>
-<select value="2.8" t="surface" v="paving_stones"/>
-<select value="2.8" t="tracktype" v="grade3"/>
-<select value="3" t="surface" v="fine_gravel"/>
-<select value="3" t="surface" v="asphalt"/>
-<select value="3" t="surface" v="concrete"/>
-<select value="3" t="tracktype" v="grade2"/>
-<select value="3" t="tracktype" v="grade1"/>
-<select value="0.1" t="highway" v="track"/><!--paths without tags-->
-```
-the whole hierarchy is defined here the "**grade1**" have the highest number when a secondary road at "**0.2**"<br>
-interspersed are the "**if**" in relation to the options proposed in the guidance options of the profile (according to what they modify, the order is important otherwise the values ​​will not be applied, they apply a times in the order in which the tag is chosen (a path which is both mud and grade1 which is inconsistent but often present in osm will be processed only once with the first tag called, here I advise you to put "mud" for mud first ^^)
+the principle consists in giving a preference to each element between **0** and **1** and **beyond 1**, <br>
+if "**1**" the routing calculation engine does not apply a penalty and uses the speed defined in the "speed" block, <br>
+if **0.x** the engine will decrease the speed of this element, <br>
+if **greater than 1** the speed of the element will be increased by the defined factor (I refer you to the help included in the OsmAnd routing file)<br>
 
 ## the "obstacle" block
 prohibits or penalizes according to elements present in osm and listed in the block
