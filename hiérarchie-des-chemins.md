@@ -1,4 +1,4 @@
-# dans OpenStreetMap
+**dans OpenStreetMap**
 un **chemin** peut être précisé de plusieurs manières
 > - la "solidité" ou "**tracktype**" pour osm qui va de 1 à 5 **[voir ici](https://wiki.openstreetmap.org/wiki/FR:Key:tracktype)**<br> ce paramètre donne une idée générale du type de chemin, de la piste en concassé au chemin de champs avec juste le passage sur le terrain
 
