@@ -1,6 +1,9 @@
 # functioning
 3 modes are automatically applied depending on the type of profiles OsmAnd<br>
-these 3 modes play on the colors of the tracks and their representation.
+these 3 modes play on the colors of the tracks and their representation. <br>
+**[les chemins](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/hi%C3%A9rarchie-des-chemins)**<br>
+**[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers)**
+
 
 the 3 profiles provided in the installation file are pre-configured like this
 - pedestrian for the **enduro** profile
