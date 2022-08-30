@@ -1,9 +1,13 @@
 **[infos génériques sur les 3 routages](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/%F0%9F%87%AB%F0%9F%87%B7--Routing)**
 
 Dans l'ordre en partant du début du fichier les paramètres modifiables pour influer sur le calcul
-> - `	<attribute name="heuristicCoefficient" value="3.4" />` indice de "pifométrie" <br>*(plus il est bas plus le calcul respecte les instructions du fichier, mais plus le calcul sera lent)*
+> - `<attribute name="heuristicCoefficient" value="3.4" />` indice de "pifométrie"
 
-> - `	<routingProfile name="petit_trail" baseProfile="car" restrictionsAware="true" minSpeed="1" defaultSpeed="40.0" maxSpeed="110.0" sharpTurn="" slightTurn="" roundaboutTurn="" followSpeedLimitations="false" onewayAware="true">`<br> *(testez d'autres valeurs, sachant qu'elles seront écrasées par celle du réglage du profil OsmAnd)*
+*(plus il est bas plus le calcul respecte les instructions du fichier, mais plus le calcul sera lent)*
+
+> - `<routingProfile name="petit_trail" baseProfile="car" restrictionsAware="true" minSpeed="1" defaultSpeed="40.0" maxSpeed="110.0" sharpTurn="" slightTurn="" roundaboutTurn="" followSpeedLimitations="false" onewayAware="true">`<br> 
+
+*(testez d'autres valeurs, sachant qu'elles seront écrasées par celle du réglage du profil OsmAnd)*
 
 # access
 **ce qui ne sera pas inclus dans les calculs de routage à cause de value="-1"**
