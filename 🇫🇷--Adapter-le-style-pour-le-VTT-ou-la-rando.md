@@ -1,11 +1,20 @@
 # Difficulté
-les symboles visuels par dessus les sentiers pour signifier leur difficulté sont regroupés dans le fichier à partir de la ligne 3787 (dans le bloc "**line**")
-
-le premier bloc concerne le VTT
+les symboles visuels par dessus les sentiers / chemins pour signifier leur difficulté sont regroupés dans le fichier à partir de la ligne 3971 (dans le bloc "**line**")
 
 ![mtb_scale](https://user-images.githubusercontent.com/83398215/181519798-a132b48f-42f2-4cc5-ba69-1fb2d4e12993.png)
+
+le premier bloc concerne l'état des chemins
+```			<!--difficulté sentier/chemins -->
+			<apply difficulte="false" >				
+				<apply_if additional="surface=mud" color_3="#ff9933"/>
+				<apply_if additional="smoothness=very_horrible" color_3="#ff0000"/>
+				<apply_if additional="smoothness=impassable" color_3="#000000" >	
+					<case nightMode="true" color_3="#cccccc"/>
+				</apply_if>
 ```
-				<!--difficulté mtb -->
+
+le second bloc concerne le VTT
+```				<!--difficulté mtb -->
 				<case additional="mtb:scale=0" color_2="#00ff00" />
 				<case additional="mtb:scale:imba=0" color_2="#00ff00" />
 				<case additional="mtb:scale=1" color_2="#ff9933" />
@@ -19,12 +28,11 @@ le premier bloc concerne le VTT
 				<case additional="mtb:scale=5" color_2="#000000" />
 				<case additional="mtb:scale=6" color_2="#000000" />
 ```
-le sentier étant défini en amont, ici il s'agit juste de rajouter les points de couleur selon les critères "**mtb:scale**" grâce à la couleur "**color_2**" qui vient s'ajouter au sentier.<br>
+le chemin étant défini en amont, ici il s'agit juste de rajouter les points de couleur selon les critères "**mtb:scale**" grâce à la couleur "**color_2**" qui vient s'ajouter au sentier.<br>
 pour mon usage je n'ai mis que 4 couleurs, libre à vous de segmenter différemment.
 
 le principe est exactement le même pour les "**sac_scale**" dans le bloc suivant
-```
-				<!-- difficulté alpine	-->
+```				<!-- difficulté alpine	-->
 				<case additional="sac_scale=hiking" color_2="#ff9933" />
 				<case additional="sac_scale=mountain_hiking" color_2="#ff0000" />
 				<case additional="sac_scale=demanding_mountain_hiking" color_2="#000000" />
@@ -34,7 +42,7 @@ le principe est exactement le même pour les "**sac_scale**" dans le bloc suivan
 ```
 vous pouvez donc si le rendu vous plait, l'adapter facilement pour voir tous les niveaux de difficulté (ici pour les "**sac_scale**" je n'en ai mis que 3)
 
-la fin du bloc (ligne 3809) gère la taille des points (**strokeWidth_2**) et leur espacement (**pathEffect_2**)
+la fin du bloc (ligne 4034) gère la taille des points (**strokeWidth_2**) et leur espacement (**pathEffect_2**)
 ```
 				<apply cap_2="ROUND">
 					<case maxzoom="15" strokeWidth_2="8" pathEffect_2="1_50" />
@@ -46,7 +54,7 @@ la fin du bloc (ligne 3809) gère la taille des points (**strokeWidth_2**) et le
 ```
 
 # Chemins
-la "**qualité**" des chemins est défini à partir de la ligne 3531 du bloc "**line**" du fichier<br>
+la "**qualité**" des chemins est défini à partir de la ligne 3549 du bloc "**line**" du fichier<br>
 j'ai retenu 5 niveaux de "qualité" (carrossabilité pour un usage moto / 4x4) et le sixième est les chemins (track) sans précisions dans OpenStreetMap
 
 chaque niveau regroupe les tags osm que j'ai jugés opportuns pour définir une couleur et une épaisseur aux chemins
@@ -109,14 +117,14 @@ chaque niveau regroupe les tags osm que j'ai jugés opportuns pour définir une 
 ```
 ici le bloc "**facile**" (très carrossable pour n'importe quel véhicule), ce sont les chemins marrons sur la carte (ou les doubles pointillés quand le mode "**ign**" est actif, leur épaisseur varie en fonction du zoom pour une meilleure lisibilité et ils sont aussi utilisés dans une variante du style "**lessDetailled**" avec une couleur différente.
 
-Vous pouvez déplacer n'importe quel `<case additional=` dans n'importe quel bloc (facile/carrossable/medium/hard/impassable) pour réorganiser votre propre échelle de "praticabilité" d'un chemin.<br>
+Vous pouvez déplacer n'importe quel `<case additional=...` dans n'importe quel bloc (facile/carrossable/medium/hard/impassable) pour réorganiser votre propre échelle de "praticabilité" d'un chemin.<br>
 mettez les critères les plus restrictif en premier, sinon le critère le plus généraliste type "**tractype**" va l'emporter.
 
 # Balisages
-ils sont regroupés en 3 catégories à partir de la ligne 3929 du bloc "**line**" du fichier
+ils sont regroupés en 3 catégories à partir de la ligne 4111 du bloc "**line**" du fichier
 
 ## vélo
-ils sont invisibles dans ma version à cause de la couleur `color="#0000ffff"`et du `strokeWidth="0.1:1` il suffit de les modifier pour les faire apparaitre ;)
+ils sont invisibles dans ma version à cause de la couleur invisible `color="#0000ffff"`et du `strokeWidth="0.1:1` il suffit de les modifier pour les faire apparaitre ;)
 
 ```
 		<!-- balisage vélo -->
@@ -169,7 +177,7 @@ j'ai ici utilisé les "**shadowColor**" à la place des "**strokeWidth**" pour r
 pour modifier l'épaisseur vous devez augmenter les "**shadowRadius**" , pour changer les couleurs vous devez modifier les "**shadowColor**"
 
 ## Pedestre
-toutes les catégories sont représentées (même le simple tag "**hiking**" sur un chemin) en 3 symbolique habituelles en France, un surlignage orangé/rouge pour les GR, orangé pour les TR, jaune pour les PR
+toutes les catégories sont représentées (même le simple tag "**hiking**" sur un chemin) en 3 symboliques habituelles en France, un surlignage orangé/rouge pour les GR, orangé pour les TR, jaune pour les PR
 ```
 		<!-- balisages pedestre -->
 		<switch  balisage="false" >
@@ -199,14 +207,12 @@ toutes les catégories sont représentées (même le simple tag "**hiking**" sur
 j'ai ici utilisé les "**shadowColor**" à la place des "**strokeWidth**" pour résoudre des problèmes de chevauchement/opacité<br>
 pour modifier l'épaisseur vous devez augmenter les "**shadowRadius**" , pour changer les couleurs vous devez modifier les "**shadowColor**"
 
-## symboles et nom itinéraires pédestres
-ils sont dans le bloc "**text**" du fichier à la ligne 960<br>
+## symboles et noms des itinéraires pédestres
+ils sont dans le bloc "**text**" du fichier à la ligne 953<br>
 3 blocs pour 3 symboles usuels (blanc/rouge pour GR), (jaune/orange pour TR), (jaune pour PR)
 
 ici le niveau GR
-
-```
-		<!-- hiking name -->
+```		<!-- hiking name -->
 		<switch minzoom="18" lessDetailed="false" textWrapWidth="20" >
 			<case tag="network_iwn" value=""  nameTag="hiking_route_name"/>
 			<case tag="network_nwn" value=""  nameTag="hiking_route_name"/>
@@ -255,9 +261,8 @@ premier bloc pour le nom des parcours<br>
 dernier bloc pour les icônes avec le texte invisible (sinon il vient par dessus le symbole)
 
 ## symboles VTT
-en suivant dans le bloc "line" du fichier à la ligne 1004
-```
-		<!-- MTB ref-->
+en suivant dans le bloc "line" du fichier à la ligne 998
+```		<!-- MTB ref-->
 		<switch minzoom="18" lessDetailed="false" textWrapWidth="25" textOrder="80">
 			<case tag="route_mtb" value="" nameTag="bicycle_ref" nameTag2="mtb:name" textDy="12" textColor="#ff0000"/>
 			<case tag="route_mtb" value="" nameTag="bicycle_mtb:name"  textDy="-24" textColor="#00ff00"/>
