@@ -19,7 +19,7 @@ ce sont les tags suivants qui vont être utilisés par le routage "**enduro**"
 - "mtb:scale" "3"
 - "sac_scale" "mountain_hiking"
 
-# sentiers "impassables" points noirs
+# sentiers "impassables" points noirs (blanc en mode nuit)
 - "mtb:scale" "4"
 - "mtb:scale" "5"
 - "mtb:scale" "6"
@@ -27,3 +27,18 @@ ce sont les tags suivants qui vont être utilisés par le routage "**enduro**"
 - "sac_scale" "alpine_hiking"
 - "sac_scale" "demanding_alpine_hiking"
 - "sac_scale" "difficult_alpine_hiking"
+
+# chemins
+la même échelle s'applique aux chemins (track) mais d'une part ils sont rarement précisés car ça reste des chemins (dont la largeur permet de passer en "louvoyant" entre les obstacles) et d'autre part ils sont destinés à des engins motorisés (spécialisés parfois)
+
+vous trouverez 
+- quelques points **orange** pour un chemin dégradé ou boueux (bourbier)
+> **surface=mud**
+- des points **rouges** pour un chemin très dégradé
+> **smoothness=very_horrible**
+- des points **noir** (blanc en mode nuit) pour un chemin détruit impassable par un 4 roues (ou plus)
+> **smoothness=impassable**
+
+# montée (affectueusement surnommée "grimpette")
+- tant sur les chemins que les sentiers vous pouvez rencontrer de **GROS** points rouge qui marquent une pente > à 40%
+> mtb:scale:uphill=5
