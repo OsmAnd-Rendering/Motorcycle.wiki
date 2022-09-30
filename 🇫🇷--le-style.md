@@ -67,3 +67,7 @@ accessible en bas menu "**Paramétrer la carte**"
 # cacher balisages
 accessible en bas menu "**Paramétrer la carte**"
 - supprime les surlignages des itinéraires rando / VTT et leurs icônes.
+
+# ce qui ne fonctionne pas
+adresser les profils customs depuis le style, seuls les profils "standards" peuvent être utilisés pour définir des options particulières.<br>
+sous **IOS** seuls les profils créés depuis le profil "vélo" standard fonctionnent avec un routage particulier, les 3 profils sont donc des "vélo" pour osmand et il n'est pas possible de les différencier depuis le style, en tout cas je n'ai pas trouvé comment faire ...
