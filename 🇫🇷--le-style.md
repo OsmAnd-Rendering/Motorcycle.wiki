@@ -1,30 +1,22 @@
 # fonctionnement
-3 modes sont automatiquement appliqués selon le type de profils OsmAnd<br>
-ces 3 modes jouent sur les couleurs des chemins et leur représentation. <br>
+le style mets en avant les chemins / sentiers tel que défini ci-dessous <br>
 **[les chemins](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/hi%C3%A9rarchie-des-chemins)**<br>
 **[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers)**
 
-les 3 profils fournis dans le fichier d'installation sont pré-configurés comme ceci
-- piéton pour le profil **enduro**
-- vélo pour le profil **petit trail**
-- default pour le profil **gros trail** et n'importe quel autre
+les 3 profils fournis dans le fichier d'installation sont dérivés du profil **Vélo** standard d' OsmAnd
+- leurs options proviennent du fichier de style et du fichier de routage qui leur est affecté
+- les options de l'interface sont réduites au minimum (via les possibilités de personnalisation de l'interface)
 
 les courbes de niveau et l'ombrage du terrain apparaissent au zoom 200m (si le zoom carte est de 75%), vous pouvez bien sur le modifier par la suite.
 
-## le profil "**enduro**"
-- pour **le profil enduro** tous les chemins sont en trait continu vert foncé, les pistes restent en marron, seuls les sentiers sont en pointillés noir.
+## les profils
+- les chemins sont en trait vert continu si carrossable selon la météo, sinon vert pointillés, les pistes sont en marron, les sentiers sont en pointillés noir.
 
 <img src="https://user-images.githubusercontent.com/83398215/183846520-f4b2280c-8031-4b98-9402-72fd26558cca.jpg" width="400" >
 
-## le profil "**petit trail**"
-- pour **le profil petit trail** les chemins sont en vert foncé avec des pointillés selon leur "qualité" et un switch **cacher chemin sans info** permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes sont en marron et les sentiers en noir.
+- un switch **cacher chemin sans info** permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
 
 <img src="https://user-images.githubusercontent.com/83398215/183848298-f299a64e-dc08-429d-94c6-53fc06365bbe.jpg" width="400" >
-
-## le profil "**gros trail**" et n'importe quel autre
-- pour **le profil gros trail** les chemins en vert sont moins foncés (meilleure différentiation avec les pistes marrons) et les sentiers en gris.
-
-<img src="https://user-images.githubusercontent.com/83398215/183851725-41acaa6f-19a1-4b29-8ac1-cfb78de99138.jpg" width="400" >
 
 # mode "**comme IGN**"
 dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" pour
