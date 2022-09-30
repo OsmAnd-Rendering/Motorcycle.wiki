@@ -13,9 +13,7 @@ OsmAnd et ses dossiers se trouve maintenant au premier niveau de votre "<b>Mémo
 <b>ATTENTION</b> vous devez supprimer l'ancien avant de copier le nouveau et pire si comme moi vous avez un <b>Samsung</b> avec Android 12 vous devrez après avoir supprimé l'ancien fichier repasser en mode USB charge avant de revenir en mode USB partage de fichier ...
 
 créez 3 profils dans OSMAND <span style="font-size: small;"><span style="font-weight: normal;">(inutile si vous avez pris les sauvegardes proposées au dessus)
-- créez le premier en clonant le profil "**en voiture**" standard et nommez le "**gros trail**"
-- créez le second en clonant le profil "**velo**" standard et nommez le "**petit trail**"
-- créez le troisième en clonant le profil "**a pied**" standard et nommez le "**enduro**"
+- créez les 3 profils en clonant le profil "**velo**" standard et nommez les **gros_trail**, **petit trail** et **enduro**
 
 copiez les <b>3 fichiers de routage</b> dans le dossier "<b>routing</b>" sous "<b>osmand</b>" de votre téléphone<br>
 (mêmes remarques qu'au dessus quand au remplacement d'anciennes versions déjà existantes ...)<br>
