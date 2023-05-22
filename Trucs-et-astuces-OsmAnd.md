@@ -1,0 +1,15 @@
+## A propos de lags sur le positionnement ou lors du déplacement de la carte
+- désactiver "**animer ma position**" dans les "**paramètres généraux**" du profil utilisé
+- activer "**aucune animation**" dans le même menu
+vous "sauterez" brutalement d'une position à l'autre mais sans retard (surtout si votre matériel n'est pas très performant) 
+- choisissez dans "**paramètres**" > "**paramètres Osmand**" "**Android API**" à la place de "**google play service**"
+- dans les options de votre Android choisissez le "**service de localisation**" et désactivez les améliorations de la précision ce qui aura pour effet de forcer uniquement le **GPS** (outre vous faire économiser de la batterie, le bluetooth et le Wifi étant assez rares dans la nature ^^)
+- si vous avez activé les "**options développeur**" de votre Android, cherchez une option en rapport avec les constellations satellite GPS et activez si vous le pouvez toutes les constellations.
+- si votre matériel le permet, activez le "**moteur de rendu de la carte**" en "**version 2(OpenGL)**" qui est nettement plus fluide, rapide et consomme beaucoup moins de batterie, basculez la vue en perspective vous verrez plus "loin" devant vous.
+
+## d'une façon générale bannissez tout ce qui peut interférer avec OsmAnd en cours de fonctionnement
+- rouler en mode avion (si vous avez une SIM)
+- utilisez le moins possible d'application en plus pour faire le boulot de navigation ou d'enregistrement de trace (utilisez les plugin fourni)
+- mettez l'appli et ses cartes sur le stockage interne du téléphone, pas sur la SD card qui peut être très lente, voire même se déconnecter en cours de session ...
+
+** n'utilisez le "guidage" que si c'est indispensable (ça consomme du CPU donc de la batterie et ça recalcule parfois à mauvais escient), affichez votre trace à l'écran et suivez là en temps réel, avec un peu d'habitude c'est très efficace et pas de distraction par les infos de guidage parfois complexe en environnement moto tout terrain ou l'on à besoin de se concentrer sur ce qui est devant...**
