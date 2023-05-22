@@ -16,5 +16,5 @@ vous "sauterez" brutalement d'une position à l'autre mais sans retard (surtout 
 
 **si vous avez un écran Oled, basculez sur le mode nuit**, vous économiserez de la batterie en plus d'y gagner en lisibilité lors du roulage.
 
-dans cette configuration j'utilise entre 5 et 6% de batterie par heure de fonctionnement sur ma batterie de 5000 mA 
+dans cette configuration j'utilise entre 5 et 6% de batterie par heure de fonctionnement sur ma batterie de 5000 mA. 
 je ne me soucis donc pas en cours de balade de l'alimentation de mon GPS.
