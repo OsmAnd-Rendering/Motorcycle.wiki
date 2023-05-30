@@ -26,5 +26,8 @@ je ne me soucis donc pas en cours de balade de l'alimentation de mon GPS.
 
 ⚠️ ayez à l'esprit que plus le type d'itinéraire est complexe, par exemple en vélo avec de nombreuses restrictions conditionnelles, plus le calcul sera long et plus vous devrez mettre des points de passage proches les uns des autres.
 - ""gros trail"" sans option tente de trouver des chemins d'un certain type qui ne sont pas forcément présent dans l'environnement proche de votre parcours, si le moteur de routage n'en trouve pas ... soit il prend la route après un très long temps de calcul, soit l'appli plante pour usage excessif de ressource !
+- mes profils moto sont conçus pour chercher des chemins plutôt que des routes ... seules les petites routes qui joignent les chemins entre eux le plus souvent ne sont pas trop pénalisées ...
+
+⚠️ si vous cherchez à sortir d'une grosse ville avec un de mes profils, vous allez empreinter des ruelles plutôt que de grands axes ...
 
  💡pour contourner ce problème, ne tentez pas de calcul entre 2 points de plus de 300 km dans une région avec beaucoup de chemins marrons et 150 km dans une région sans chemins marrons sur la carte.
