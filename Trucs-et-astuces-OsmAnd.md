@@ -20,10 +20,11 @@ dans cette configuration j'utilise entre 5 et 6% de batterie par heure de foncti
 je ne me soucis donc pas en cours de balade de l'alimentation de mon GPS.
 
 ## pour le calcul d'itinéraire, aussi bien avec mes routages qu'avec celui d'origine OsmAnd
-- commencez par augmenter la quantité de mémoire allouée au calcul d'itinéraire dans le plugin "Débogage et développement OsmAnd" accessible depuis le menu principal sous "Gestionnaire d'extensions".
+- commencez par augmenter la quantité de mémoire allouée au calcul d'itinéraire dans le plugin "**Débogage et développement OsmAnd**" accessible depuis le menu principal sous "**Gestionnaire d'extensions**".
 - veillez à mettre vos points sur des routes accessibles par le profil que vous utilisez (ne démarrez pas un itinéraire voiture depuis une passerelle piéton par exemple ...)
-- en cas de doute sur la validité de mes routages, tentez le calcul avec le profil "moto" standard d'OsmAnd en activant les chemins (privilégier les routes non revêtues") et comparez (il est très restrictif et très exigeant en puissance de calcul et plante rapidement si vous demandez un itinéraire trop long/complexe)
+- en cas de doute sur la validité de mes routages, tentez le calcul avec le profil "**moto**" standard d'OsmAnd en activant les chemins ("**privilégier les routes non revêtues**") et comparez (il est très restrictif et très exigeant en puissance de calcul et plante rapidement si vous demandez un itinéraire trop long/complexe)
 
 ⚠️ ayez à l'esprit que plus le type d'itinéraire est complexe, par exemple en vélo avec de nombreuses restrictions conditionnelles, plus le calcul sera long et plus vous devrez mettre des points de passage proches les uns des autres.
-- gros trail sans option tente de trouver des chemins d'un certain type qui ne sont pas forcément présent dans l'environnement proche de votre parcours, si le moteur de routage n'en trouve pas ... soit il prend la route après un très long temps de calcul, soit l'appli plante pour usage excessif de ressource !
+- ""gros trail"" sans option tente de trouver des chemins d'un certain type qui ne sont pas forcément présent dans l'environnement proche de votre parcours, si le moteur de routage n'en trouve pas ... soit il prend la route après un très long temps de calcul, soit l'appli plante pour usage excessif de ressource !
+
  💡pour contourner ce problème, ne tentez pas de calcul entre 2 points de plus de 300 km dans une région avec beaucoup de chemins marrons et 150 km dans une région sans chemins marrons sur la carte.
