@@ -105,3 +105,6 @@ et changez éventuellement la couleur lorsqu'une option est activée (ici "arrie
 - renommer "gris" avec le nom que vous avez défini
 - modifiez la couleur
 - recommencez l'opération pour les couleurs suivantes.
+- sauvegardez votre fichier
+- relancer OsmAnd
+vous aurez maintenant une nouvelle option (après "**niveau de gris**" que vous pourrez activer pour voir vos couleurs.
