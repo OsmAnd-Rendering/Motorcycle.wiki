@@ -81,7 +81,7 @@ pour économiser de la batterie avec un écran OLED et obtenir une lecture contr
 
 # modification des couleurs
 
-vous pouvez modifier relativement facilement le style pour les couleurs de la végétation sur la carte et crée une option pour l'activer selon le choix<br>
+vous pouvez modifier relativement facilement le style pour les couleurs de la végétation sur la carte et créer une option pour l'activer selon votre choix<br>
 de la même façon vous pouvez modifier les couleurs des chemins (et interdictions)
 
 ## modification couleurs chemins
