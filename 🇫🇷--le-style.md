@@ -78,3 +78,30 @@ pour économiser de la batterie avec un écran OLED et obtenir une lecture contr
 - désactive certains éléments
 
 <img src="https://user-images.githubusercontent.com/83398215/183854484-0e1a4568-ddf1-415a-a307-6a3672db62eb.jpg" width="400" >
+
+## modification des couleurs
+
+vous pouvez modifier relativement facilement le style pour les couleurs de la végétation sur la carte et crée une option pour l'activer selon le choix<br>
+de la même façon vous pouvez modifier les couleurs des chemins (et interdictions)
+
+### modification couleurs chemins
+- ouvrez le fichier (chemin variable selon votre installation personnelle) /net.osmand (ou osmand+ ou osmand~ selon votre version)/files/rendering/enduro.render.xml
+
+- aller à la ligne 197 du fichier<br>
+![modif_couleur](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/94f9d64a-6dc6-42ba-b5fd-a7ca274f1a3c)
+
+- changez 
+
+attrColorValue="#996600" ou #996600 est en RVB hexadecimal pour la couleur principale
+
+et changez éventuellement la couleur lorsqu'une option est activée (ici "arriereplan" "nightmode" "ign")
+
+### modifier la couverture sol et une option associée
+- commencez par créer votre option (comme l'option "mode gris") en copiant la ligne 16 du fichier juste en dessous et en renommant les champs **"attr" "name" "description"** comme souhaité <br>
+<renderingProperty attr="gris" name="niveaux de gris" description="niveaux de gris" type="boolean" possibleValues="" category="enduro"/>
+
+- retourner ligne 246
+- copier la ligne <case gris="true" attrColorValue="#cfd6cf"/> au dessus
+- renommer "gris" avec le nom que vous avez défini
+- modifiez la couleur
+- recommencez l'opération pour les couleurs suivantes.
