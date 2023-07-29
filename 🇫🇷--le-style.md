@@ -30,8 +30,8 @@ aller dans "**Configurer le profil**" > "**Personnalisation de l'interface utili
 
 les **chemins** sont :
 - en **trait vert continu** si carrossable selon la météo 
-- sinon **vert pointillés**
-- les **pistes** sont en **marron**
+- sinon **vert pointillés** pour les chemins d'exploitation (chemin de champs en langage courant)
+- les **pistes** empierrées carrossables sont en **marron** continu ou pointillé selon leur qualité
 - les **sentiers** sont en **pointillés noir**
 
 ![screen_free](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/5efddaee-7a72-40d3-87ac-cbb2e49bf504)
