@@ -9,17 +9,17 @@ les 3 profils fournis dans le fichier d'installation sont dérivés du profil **
 
 ![menu2](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/a1f51c78-b1eb-49d5-bb36-0f792f85265e)
 
-| menu | option |
+| option |  |
 | :----------- | :--- |
-|. **cacher balisage** | enlève l'affichage des balisages à l'écran (surlignage et icône) |
-|. **cacher chemin sans info** | passe les chemins sans précisions OpenStreetMap en trait continu |
-|. **moins détaillé** | bascule vers le mode routier |
-|. **en cas de carte arrière plan** | ajoute un sous lignage aux chemins pour mieux les voir par dessus des photos |
-|. **cacher difficulté** | masque l'affichage des points colorés sur la carte |
-|. **comme IGN** | permet d'aligner la représentation des chemins sur celle de l' IGN lorsque les cartes sont en arrière plan |
-|. **Accès restreints** | désactive l'affichage des interdictions et reserve/parc national |
-|. **niveau de gris** | jeu de couleur alternatif pour la couverture végétale |
-|. **cacher commentaire** | masque les commentaires OpenStreetMap des chemins sur la carte |
+| **cacher balisage** | enlève l'affichage des balisages à l'écran (surlignage et icône) |
+| **cacher chemin sans info** | passe les chemins sans précisions OpenStreetMap en trait continu |
+| **moins détaillé** | bascule vers le mode routier |
+| **en cas de carte arrière plan** | ajoute un sous lignage aux chemins pour mieux les voir par dessus des photos |
+| **cacher difficulté** | masque l'affichage des points colorés sur la carte |
+| **comme IGN** | permet d'aligner la représentation des chemins sur celle de l' IGN lorsque les cartes sont en arrière plan |
+| **Accès restreints** | désactive l'affichage des interdictions et reserve/parc national |
+| **niveau de gris** | jeu de couleur alternatif pour la couverture végétale |
+| **cacher commentaire** | masque les commentaires OpenStreetMap des chemins sur la carte |
 
 
 les courbes de niveau et l'ombrage du terrain apparaissent au zoom 200m (si le zoom carte est de 75%), vous pouvez bien sur le modifier par la suite.
