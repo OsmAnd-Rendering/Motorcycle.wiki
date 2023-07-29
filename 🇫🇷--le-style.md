@@ -29,14 +29,10 @@ aller dans "**Configurer le profil**" > "**Personnalisation de l'interface utili
 **[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers)**
 
 les **chemins** sont :
-
-. en **trait vert continu** si carrossable selon la météo 
-
-. sinon **vert pointillés**
-
-. les **pistes** sont en **marron**
-
-. les **sentiers** sont en **pointillés noir**
+- en **trait vert continu** si carrossable selon la météo 
+- sinon **vert pointillés**
+- les **pistes** sont en **marron**
+- les **sentiers** sont en **pointillés noir**
 
 <img src="https://user-images.githubusercontent.com/83398215/183846520-f4b2280c-8031-4b98-9402-72fd26558cca.jpg" width="400" >
 
