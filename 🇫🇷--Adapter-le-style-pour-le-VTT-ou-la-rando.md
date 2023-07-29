@@ -1,5 +1,5 @@
 # Difficulté
-les symboles visuels par dessus les sentiers / chemins pour signifier leur difficulté sont regroupés dans le fichier à partir de la ligne 3971 (dans le bloc "**line**")
+les symboles visuels par dessus les sentiers / chemins pour signifier leur difficulté sont regroupés dans le fichier à partir de la ligne 3864 (dans le bloc "**line**")
 
 ![mtb_scale](https://user-images.githubusercontent.com/83398215/181519798-a132b48f-42f2-4cc5-ba69-1fb2d4e12993.png)
 
@@ -42,7 +42,7 @@ le principe est exactement le même pour les "**sac_scale**" dans le bloc suivan
 ```
 vous pouvez donc si le rendu vous plait, l'adapter facilement pour voir tous les niveaux de difficulté (ici pour les "**sac_scale**" je n'en ai mis que 3)
 
-la fin du bloc (ligne 4034) gère la taille des points (**strokeWidth_2**) et leur espacement (**pathEffect_2**)
+la fin du bloc (ligne 3927) gère la taille des points (**strokeWidth_2**) et leur espacement (**pathEffect_2**)
 ```
 				<apply cap_2="ROUND">
 					<case maxzoom="15" strokeWidth_2="8" pathEffect_2="1_50" />
@@ -54,7 +54,7 @@ la fin du bloc (ligne 4034) gère la taille des points (**strokeWidth_2**) et le
 ```
 
 # Chemins
-la "**qualité**" des chemins est défini à partir de la ligne 3549 du bloc "**line**" du fichier<br>
+la "**qualité**" des chemins est défini à partir de la ligne 3500 du bloc "**line**" du fichier<br>
 j'ai retenu 5 niveaux de "qualité" (carrossabilité pour un usage moto / 4x4) et le sixième est les chemins (track) sans précisions dans OpenStreetMap
 
 chaque niveau regroupe les tags osm que j'ai jugés opportuns pour définir une couleur et une épaisseur aux chemins
@@ -121,21 +121,21 @@ Vous pouvez déplacer n'importe quel `<case additional=...` dans n'importe quel 
 mettez les critères les plus restrictif en premier, sinon le critère le plus généraliste type "**tractype**" va l'emporter.
 
 # Balisages
-ils sont regroupés en 3 catégories à partir de la ligne 4111 du bloc "**line**" du fichier
+ils sont regroupés en 3 catégories à partir de la ligne 4007 du bloc "**line**" du fichier
 
 ## vélo
-ils sont invisibles dans ma version à cause de la couleur invisible `color="#0000ffff"`et du `strokeWidth="0.1:1` il suffit de les modifier pour les faire apparaitre ;)
+ils sont invisibles dans ma version à cause de la couleur invisible `color="#00000000"`et du `strokeWidth="0.1` il suffit de les modifier pour les faire apparaitre ;)
 
 ```
 		<!-- balisage vélo -->
-		<switch minzoom="10" color="#0000ffff" >
+		<switch minzoom="10" color="#00000000" >
 			<case tag="route_bicycle" value=""/>
-			<apply minzoom="10" strokeWidth="0.1:1" />
+			<apply minzoom="10" strokeWidth="0.1" />
 		</switch>
 ```
 
 ## VTT
-ils sont en surlignage bleu sur la carte avec une icône de vélo bleue dans un cercle blanc qui permet de les sélectionner pour obtenir la trace (sur Android).
+ils sont en surlignage violet sur la carte avec une icône de vélo blanc dans un cercle vert qui permet de les sélectionner pour obtenir la trace (sur Android).
 
 ![vtt](https://user-images.githubusercontent.com/83398215/181530678-81f40620-15ed-46c1-b8b1-c2b6552f779f.png)
 
@@ -208,7 +208,7 @@ j'ai ici utilisé les "**shadowColor**" à la place des "**strokeWidth**" pour r
 pour modifier l'épaisseur vous devez augmenter les "**shadowRadius**" , pour changer les couleurs vous devez modifier les "**shadowColor**"
 
 ## symboles et noms des itinéraires pédestres
-ils sont dans le bloc "**text**" du fichier à la ligne 953<br>
+ils sont dans le bloc "**text**" du fichier à la ligne 942<br>
 3 blocs pour 3 symboles usuels (blanc/rouge pour GR), (jaune/orange pour TR), (jaune pour PR)
 
 ici le niveau GR
@@ -261,7 +261,7 @@ premier bloc pour le nom des parcours<br>
 dernier bloc pour les icônes avec le texte invisible (sinon il vient par dessus le symbole)
 
 ## symboles VTT
-en suivant dans le bloc "line" du fichier à la ligne 998
+en suivant dans le bloc "line" du fichier
 ```		<!-- MTB ref-->
 		<switch minzoom="18" lessDetailed="false" textWrapWidth="25" textOrder="80">
 			<case tag="route_mtb" value="" nameTag="bicycle_ref" nameTag2="mtb:name" textDy="12" textColor="#ff0000"/>
