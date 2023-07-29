@@ -10,7 +10,7 @@ les 3 profils fournis dans le fichier d'installation sont dérivés du profil **
 ![menu1](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/40e07416-9d01-4905-a4c9-b48f3ce072d7)
 
 | menu | option |
-| :-----------: | :---------- |
+| :-----------: | :--- |
 |![menu2](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/a1f51c78-b1eb-49d5-bb36-0f792f85265e)|chacune des lignes est une option offerte par le style, grisée pour inactive, colorée pour active<br><br>. **cacher balisage** > enlève l'affichage des balisages à l'écran (surlignage et icône)<br>. **cacher chemin sans info** > passe les chemins sans précisions OpenStreetMap en trait continu<br>. **moins détaillé** > bascule vers le mode routier<br>. **en cas de carte arrière plan** > ajoute un sous lignage aux chemins pour mieux les voir par dessus des photos<br>. **cacher difficulté** > masque l'affichage des points colorés sur la carte<br>. **comme IGN** > permet d'aligner la représentation des chemins sur celle de l' IGN lorsque les cartes sont en arrière plan<br>. **Accès restreints** > désactive l'affichage des interdictions et reserve/parc national<br>. **niveau de gris** > jeu de couleur alternatif pour la couverture végétale<br>. **cacher commentaire** > masque les commentaires OpenStreetMap des chemins sur la carte |
 
 
