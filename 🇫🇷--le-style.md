@@ -5,7 +5,14 @@ le style mets en avant les chemins / sentiers tel que défini ci-dessous <br>
 
 les 3 profils fournis dans le fichier d'installation sont dérivés du profil **Vélo** standard d' OsmAnd
 - leurs options proviennent du fichier de style et du fichier de routage qui leur est affecté
-- les options de l'interface sont réduites au minimum (via les possibilités de personnalisation de l'interface)
+- les options du style sont regroupées à la fin de l'onglet "**Paramétrer la carte**" dans le sous menu "**Autres caractéristiques de la carte**"
+
+![menu1](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/40e07416-9d01-4905-a4c9-b48f3ce072d7)
+
+| menu | option |
+| :-----------: | :---------- |
+|![menu2](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/a1f51c78-b1eb-49d5-bb36-0f792f85265e)|chacune des lignes est une option offerte par le style, grisée pour inactive, colorée pour active<br><br>. **cacher balisage** > enlève l'affichage des balisages à l'écran (surlignage et icône)<br>. **cacher chemin sans info** > passe les chemins sans précisions OpenStreetMap en trait continu<br>. **moins détaillé** > bascule vers le mode routier<br>. **en cas de carte arrière plan** > ajoute un sous lignage aux chemins pour mieux les voir par dessus des photos<br>. **cacher difficulté** > masque l'affichage des points colorés sur la carte<br>. **comme IGN** > permet d'aligner la représentation des chemins sur celle de l' IGN lorsque les cartes sont en arrière plan<br>. **Accès restreints** > désactive l'affichage des interdictions et reserve/parc national<br>. **niveau de gris** > jeu de couleur alternatif pour la couverture végétale<br>. **cacher commentaire** > masque les commentaires OpenStreetMap des chemins sur la carte |
+
 
 les courbes de niveau et l'ombrage du terrain apparaissent au zoom 200m (si le zoom carte est de 75%), vous pouvez bien sur le modifier par la suite.
 
