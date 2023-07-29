@@ -6,7 +6,7 @@
 # sentier "facile" points verts
 pour une moto d'enduro ...
 
-ce sont les tags suivants qui vont être utilisés par le routage "**enduro**"
+ce sont les tags suivants qui vont être utilisés par les routages
 - "mtb:scale" "0"
 
 # sentiers "technique" points oranges
