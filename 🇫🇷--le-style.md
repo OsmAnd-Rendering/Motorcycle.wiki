@@ -34,7 +34,7 @@ les **chemins** sont :
 - les **pistes** sont en **marron**
 - les **sentiers** sont en **pointillés noir**
 
-<img src="https://user-images.githubusercontent.com/83398215/183846520-f4b2280c-8031-4b98-9402-72fd26558cca.jpg" width="400" >
+![screen_free](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/5efddaee-7a72-40d3-87ac-cbb2e49bf504)
 
 - un switch "**cacher chemin sans info**" permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
 
@@ -42,8 +42,6 @@ les **chemins** sont :
 dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" pour
 - d'une part ressembler aux cartes IGN 1/25000 bleue (meilleure lisibilité de certains éléments au détriment de précisions sur les chemins)
 - d'autre part permettre l'affichage en "sous couche" des cartes IGN fournie en "live" ou préalablement enregistrées sans perturber la lisibilité.
-
-<img src="https://user-images.githubusercontent.com/83398215/183852416-0b86562e-bd08-48c4-9aba-a6ea5226bb12.jpg" width="400" >
 
 lors de l'utilisation du mode "**comme IGN**" avec les cartes en arrière plan les éléments suivants sont désactivés
 - ruisseau / rivière
@@ -53,7 +51,7 @@ lors de l'utilisation du mode "**comme IGN**" avec les cartes en arrière plan l
 
 les niveaux d'apparition des éléments sont synchronisés avec celui des cartes.
 
-<img src="https://user-images.githubusercontent.com/83398215/183852745-48b1a5ce-3654-40be-84c3-5beee01c83e2.jpg" width="400" >
+![screen_IGN](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/e5094550-8435-4cd5-aba1-1096abeb47f8)
 
 # mode "**moins détaillé**"
 pour une utilisation "routière" (idéalement en mode "**nuit**")
@@ -61,7 +59,7 @@ pour une utilisation "routière" (idéalement en mode "**nuit**")
 - pas de balisages
 - moins de points (nature / sol etc)
 
-<img src="https://user-images.githubusercontent.com/83398215/183849081-980d835f-1402-4b7b-a5d8-88f8c18c75ab.jpg" width="400" >
+![screen_less](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/75aa3858-2287-4858-932c-bc8b548660a8)
 
 # mode "**en cas de carte arrière plan**"
 disponible dans les 3 profils<br>
@@ -69,7 +67,7 @@ disponible dans les 3 profils<br>
 - bascule les sentiers en gris clair pour la lisibilité
 - couleurs adaptées pour divers éléments
 
-<img src="https://user-images.githubusercontent.com/83398215/183853121-05c0099b-0d71-4eea-86d8-ed5c2b5c5f75.jpg" width="400" ><br>
+![screen_photo](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/f8162c86-bb8a-4963-bb87-0771620cd0e9)<br>
 (la lisibilité est améliorée pour les texte en basculant sur le mode nuit )
 
 # mode "**nuit**"
@@ -77,7 +75,7 @@ pour économiser de la batterie avec un écran OLED et obtenir une lecture contr
 - adapte les couleurs de divers éléments
 - désactive certains éléments
 
-<img src="https://user-images.githubusercontent.com/83398215/183854484-0e1a4568-ddf1-415a-a307-6a3672db62eb.jpg" width="400" >
+![screen_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/dd83e9cb-81f5-4a31-96dc-eaaaf8738c1e)
 
 # modification des couleurs
 
