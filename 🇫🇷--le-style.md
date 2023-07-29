@@ -31,8 +31,6 @@ Si les options apparaissent "en vrac" dans le menu, aller dans "**Configurer le 
 
 - un switch **cacher chemin sans info** permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
 
-<img src="https://user-images.githubusercontent.com/83398215/183848298-f299a64e-dc08-429d-94c6-53fc06365bbe.jpg" width="400" >
-
 # mode "**comme IGN**"
 dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" pour
 - d'une part ressembler aux cartes IGN 1/25000 bleue (meilleure lisibilité de certains éléments au détriment de précisions sur les chemins)
@@ -55,7 +53,6 @@ pour une utilisation "routière" (n'apparait pas pour le profil **enduro**)
 - seules les pistes sont représentées en gris vert
 - pas de balisages
 - moins de points (nature / sol etc)
-- courbes de niveau uniquement aux zooms élevés
 
 <img src="https://user-images.githubusercontent.com/83398215/183849081-980d835f-1402-4b7b-a5d8-88f8c18c75ab.jpg" width="400" >
 
@@ -69,20 +66,8 @@ disponible dans les 3 profils<br>
 (la lisibilité est améliorée pour les texte en basculant sur le mode nuit )
 
 # mode "**nuit**"
-pour économiser de la batterie avec un écran OLED
+pour économiser de la batterie avec un écran OLED et obtenir une lecture contrastée simplifiée lors du roulage.
 - adapte les couleurs de divers éléments
 - désactive certains éléments
 
 <img src="https://user-images.githubusercontent.com/83398215/183854484-0e1a4568-ddf1-415a-a307-6a3672db62eb.jpg" width="400" >
-
-# cacher difficulté
-accessible en bas menu "**Paramétrer la carte**"
-- supprime les points de couleurs sur les sentiers représentant la difficulté.
-
-# cacher balisages
-accessible en bas menu "**Paramétrer la carte**"
-- supprime les surlignages des itinéraires rando / VTT et leurs icônes.
-
-# ce qui ne fonctionne pas
-adresser les profils customs depuis le style, seuls les profils "standards" peuvent être utilisés pour définir des options particulières.<br>
-sous **IOS** seuls les profils créés depuis le profil "vélo" standard fonctionnent avec un routage particulier, les 3 profils sont donc des "vélo" pour osmand et il n'est pas possible de les différencier depuis le style, en tout cas je n'ai pas trouvé comment faire ...
