@@ -40,7 +40,7 @@ les **chemins** sont :
 
 <img src="https://user-images.githubusercontent.com/83398215/183846520-f4b2280c-8031-4b98-9402-72fd26558cca.jpg" width="400" >
 
-- un switch **cacher chemin sans info** permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
+- un switch "**cacher chemin sans info**" permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
 
 # mode "**comme IGN**"
 dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" pour
