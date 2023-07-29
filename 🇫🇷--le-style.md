@@ -22,7 +22,7 @@ les 3 profils fournis dans le fichier d'installation sont dérivés du profil **
 | **cacher commentaire** | masque les commentaires OpenStreetMap des chemins sur la carte |
 
 
-les courbes de niveau et l'ombrage du terrain apparaissent au zoom 200m (si le zoom carte est de 75%), vous pouvez bien sur le modifier par la suite.
+Si les options apparaissent "en vrac" dans le menu, aller dans "**Configurer le profil**" > "**Personnalisation de l'interface utilisateur**" > "**Paramétrer la carte**" et tout en bas "**Rétablir les paramètres par défaut**" vous permettra de retrouver un menu bien rangé dans lequel vous pouvez replier les sous catégories.
 
 ## les profils
 - les chemins sont en trait vert continu si carrossable selon la météo, sinon vert pointillés, les pistes sont en marron, les sentiers sont en pointillés noir.
