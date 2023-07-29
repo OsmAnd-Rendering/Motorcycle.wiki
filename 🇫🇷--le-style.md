@@ -81,7 +81,7 @@ pour économiser de la batterie avec un écran OLED et obtenir une lecture contr
 
 # modification des couleurs
 
-vous pouvez modifier relativement facilement le style pour les couleurs de la végétation sur la carte et créer une option pour l'activer selon votre choix<br>
+vous pouvez modifier relativement facilement le style pour les couleurs de la végétation sur la carte et créer une option dans le menu "**Paramétrer la carte**" pour l'activer selon votre choix<br>
 de la même façon vous pouvez modifier les couleurs des chemins (et interdictions)
 
 ## modification couleurs chemins
@@ -96,16 +96,18 @@ attrColorValue="#996600" ou #996600 est en RVB hexadecimal pour la couleur princ
 
 et changez éventuellement la couleur lorsqu'une option est activée (ici **"arriereplan" "nightmode" "ign"**)
 
+###### <i>la couleur sera mise à jour partout ou elle est utilisée dans le reste du code (principe de la variable)</i>
+
 ## modifier la couverture sol et une option associée
-- commencez par créer votre option (comme l'option "mode gris") en copiant la ligne 16 du fichier juste en dessous et en renommant les champs **"attr" "name" "description"** comme souhaité
+- commencez par créer votre option (comme l'option "**mode gris**") en copiant la ligne 16 du fichier juste en dessous et en renommant les champs **"attr" "name" "description"** comme souhaité
 
 `<renderingProperty attr="gris" name="niveaux de gris" description="niveaux de gris" type="boolean" possibleValues="" category="enduro"/>`
 
-- retourner ligne 246
-- copier la ligne <case gris="true" attrColorValue="#cfd6cf"/> au dessus
-- renommer "gris" avec le nom que vous avez défini
-- modifiez la couleur
+- retournez ligne 246
+- copiez la ligne <case gris="true" attrColorValue="#cfd6cf"/> et collez-la au dessus
+- renommez "gris" avec le nom que vous avez défini
+- modifiez la couleur #RRVVBB
 - recommencez l'opération pour les couleurs suivantes.
 - sauvegardez votre fichier
-- relancer OsmAnd
-vous aurez maintenant une nouvelle option (après "**niveau de gris**" que vous pourrez activer pour voir vos couleurs.
+- relancez OsmAnd
+vous aurez maintenant une nouvelle option (après "**niveau de gris**") que vous pourrez activer pour voir vos couleurs.
