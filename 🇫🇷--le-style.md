@@ -26,7 +26,7 @@ aller dans "**Configurer le profil**" > "**Personnalisation de l'interface utili
 
 ### le style mets en avant les chemins / sentiers tel que défini ci-dessous <br>
 **[les chemins](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/hi%C3%A9rarchie-des-chemins)**<br>
-**[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers)**
+**[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers---chemins)**
 
 les **chemins** sont :
 - en **trait vert continu** si carrossable selon la météo 
