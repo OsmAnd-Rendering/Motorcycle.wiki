@@ -35,6 +35,8 @@ les **chemins** sont :
 - les **sentiers** sont en **pointillés noir**
 
 ![screen_free](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/5efddaee-7a72-40d3-87ac-cbb2e49bf504)
+![screen_jour](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/7507a2b3-e8d5-49c4-8c2b-373c0da46604)
+![screen_3D](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/8fe0989f-573f-4e26-80e3-e623c042d4ee)
 
 - un switch "**cacher chemin sans info**" permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
 
