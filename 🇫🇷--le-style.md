@@ -94,11 +94,12 @@ de la même façon vous pouvez modifier les couleurs des chemins (et interdictio
 
 attrColorValue="#996600" ou #996600 est en RVB hexadecimal pour la couleur principale
 
-et changez éventuellement la couleur lorsqu'une option est activée (ici "arriereplan" "nightmode" "ign")
+et changez éventuellement la couleur lorsqu'une option est activée (ici **"arriereplan" "nightmode" "ign"**)
 
 ## modifier la couverture sol et une option associée
-- commencez par créer votre option (comme l'option "mode gris") en copiant la ligne 16 du fichier juste en dessous et en renommant les champs **"attr" "name" "description"** comme souhaité <br>
-<renderingProperty attr="gris" name="niveaux de gris" description="niveaux de gris" type="boolean" possibleValues="" category="enduro"/>
+- commencez par créer votre option (comme l'option "mode gris") en copiant la ligne 16 du fichier juste en dessous et en renommant les champs **"attr" "name" "description"** comme souhaité
+
+`<renderingProperty attr="gris" name="niveaux de gris" description="niveaux de gris" type="boolean" possibleValues="" category="enduro"/>`
 
 - retourner ligne 246
 - copier la ligne <case gris="true" attrColorValue="#cfd6cf"/> au dessus
