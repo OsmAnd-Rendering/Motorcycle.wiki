@@ -1,9 +1,8 @@
 # fonctionnement
-le style mets en avant les chemins / sentiers tel que défini ci-dessous <br>
-**[les chemins](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/hi%C3%A9rarchie-des-chemins)**<br>
-**[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers)**
 
-les 3 profils fournis dans le fichier d'installation sont dérivés du profil **Vélo** standard d' OsmAnd
+### le style est appliqué aux 3 profils créés lors de l'installation
+ces 3 profils sont identiques à part la couleur et le routage qui leur est affecté par le processus d'installation.<br>
+ces 3 profils sont nécessaires pour utiliser les 3 routages différents fournis.
 - leurs options proviennent du fichier de style et du fichier de routage qui leur est affecté
 - les options du style sont regroupées à la fin de l'onglet "**Paramétrer la carte**" dans le sous menu "**Autres caractéristiques de la carte**"
 
@@ -22,10 +21,22 @@ les 3 profils fournis dans le fichier d'installation sont dérivés du profil **
 | **cacher commentaire** | masque les commentaires OpenStreetMap des chemins sur la carte |
 
 
-Si les options apparaissent "en vrac" dans le menu, aller dans "**Configurer le profil**" > "**Personnalisation de l'interface utilisateur**" > "**Paramétrer la carte**" et tout en bas "**Rétablir les paramètres par défaut**" vous permettra de retrouver un menu bien rangé dans lequel vous pouvez replier les sous catégories.
+Si les options apparaissent "en vrac" dans le menu, <br>
+aller dans "**Configurer le profil**" > "**Personnalisation de l'interface utilisateur**" > "**Paramétrer la carte**" et tout en bas "**Rétablir les paramètres par défaut**" vous permettra de retrouver un menu bien rangé dans lequel vous pouvez replier les sous catégories.
 
-## les profils
-- les chemins sont en trait vert continu si carrossable selon la météo, sinon vert pointillés, les pistes sont en marron, les sentiers sont en pointillés noir.
+### le style mets en avant les chemins / sentiers tel que défini ci-dessous <br>
+**[les chemins](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/hi%C3%A9rarchie-des-chemins)**<br>
+**[les sentiers](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/difficult%C3%A9-des-sentiers)**
+
+les **chemins** sont :
+
+. en **trait vert continu** si carrossable selon la météo 
+
+. sinon **vert pointillés**
+
+. les **pistes** sont en **marron**
+
+. les **sentiers** sont en **pointillés noir**
 
 <img src="https://user-images.githubusercontent.com/83398215/183846520-f4b2280c-8031-4b98-9402-72fd26558cca.jpg" width="400" >
 
@@ -41,7 +52,7 @@ dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme
 lors de l'utilisation du mode "**comme IGN**" avec les cartes en arrière plan les éléments suivants sont désactivés
 - ruisseau / rivière
 - points au sol sauf **barrières**
-- textes
+- textes saufs villes/villages
 - courbes de niveau
 
 les niveaux d'apparition des éléments sont synchronisés avec celui des cartes.
@@ -49,7 +60,7 @@ les niveaux d'apparition des éléments sont synchronisés avec celui des cartes
 <img src="https://user-images.githubusercontent.com/83398215/183852745-48b1a5ce-3654-40be-84c3-5beee01c83e2.jpg" width="400" >
 
 # mode "**moins détaillé**"
-pour une utilisation "routière" (n'apparait pas pour le profil **enduro**)
+pour une utilisation "routière" (idéalement en mode "**nuit**")
 - seules les pistes sont représentées en gris vert
 - pas de balisages
 - moins de points (nature / sol etc)
