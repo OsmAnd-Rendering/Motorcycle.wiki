@@ -87,7 +87,7 @@ de la même façon vous pouvez modifier les couleurs des chemins (et interdictio
 ## modification couleurs chemins
 - ouvrez le fichier (chemin variable selon votre installation personnelle) /net.osmand (ou osmand+ ou osmand~ selon votre version)/files/rendering/enduro.render.xml
 
-- aller à la ligne 197 du fichier<br>
+- aller à la ligne 201 du fichier<br>
 ![modif_couleur](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/94f9d64a-6dc6-42ba-b5fd-a7ca274f1a3c)
 
 - changez 
@@ -103,8 +103,8 @@ et changez éventuellement la couleur lorsqu'une option est activée (ici **"arr
 
 `<renderingProperty attr="gris" name="niveaux de gris" description="niveaux de gris" type="boolean" possibleValues="" category="enduro"/>`
 
-- retournez ligne 246
-- copiez la ligne <case gris="true" attrColorValue="#cfd6cf"/> et collez-la au dessus
+- retournez ligne 256
+- copiez la ligne <case gris="true" attrColorValue="#cfd6cf"/> et collez là au dessus
 - renommez "gris" avec le nom que vous avez défini
 - modifiez la couleur #RRVVBB
 - recommencez l'opération pour les couleurs suivantes.
