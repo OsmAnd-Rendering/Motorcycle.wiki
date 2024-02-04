@@ -1,4 +1,4 @@
-**[infos génériques sur les 3 routages](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/FR--Routing)**
+**[infos génériques sur les 3 routages](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/FR%E2%80%94Routing)**
 
 Dans l'ordre en partant du début du fichier les paramètres modifiables pour influer sur le calcul
 > - `<attribute name="heuristicCoefficient" value="3.4" />` indice de "pifométrie"
