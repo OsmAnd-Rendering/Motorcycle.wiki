@@ -7,7 +7,7 @@ un **chemin** peut être précisé de plusieurs manières
 > - le matériau de sa surface "**surface**" pour osm qui va du goudron au sol nu en passant par de nombreux autres **[voir le wiki OpenStreetMap ici](https://wiki.openstreetmap.org/wiki/FR:Key:surface)**
 
 # les 4 catégories de chemins 
-qui vont de "**utilisable en moto lourde sans pneus vraiment adaptés**"" à "**uniquement avec une moto relativement légère aux pneus adaptés**", la cinquième est juste les chemins génériques sans renseignements particulier dans OpenStreetMap.
+qui vont de "**utilisable en moto lourde sans pneus vraiment adaptés**" à "**uniquement avec une moto relativement légère aux pneus adaptés**", la cinquième est juste les chemins génériques sans renseignements particulier dans OpenStreetMap.
 
 ces catégories sont utilisées pour représenter visuellement les chemins dans le style d'affichage
 et dans chacun des 3 routages
