@@ -1,6 +1,6 @@
 # fonctionnement
 
-### le style est appliqué aux 3 profils créés lors de l'installation
+### le style d'affichage est appliqué aux 3 profils créés lors de l'installation
 ces 3 profils sont identiques à part la couleur et le routage qui leur est affecté par le processus d'installation.<br>
 ces 3 profils sont nécessaires pour utiliser les 3 routages différents fournis.
 - leurs options proviennent du fichier de style et du fichier de routage qui leur est affecté
