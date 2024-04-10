@@ -17,7 +17,7 @@ et dans chacun des 3 routages
 | :-------------: | :-------------: |
 ![carrossable_1](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/0c863588-7942-45c4-8bd9-af145623d93a) | ![carrossable_1_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/9bba0dcb-eca9-4988-9374-194a27186688) |
 
-ce sont les tags que le routage "**gros_trail**" va utiliser en priorité pour vous faire passer
+ce sont les tags **OpenStreetMap** que le routage "**gros_trail**" va utiliser en priorité pour vous faire passer
 - "surface" "unhewn_cobblestone"
 - "surface" "paved"
 - "surface" "paving_stones"
