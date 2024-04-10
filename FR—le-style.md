@@ -39,7 +39,7 @@ les **chemins** sont :
 - un switch "**cacher chemin sans info**" dans les options du style permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
 
 # mode "**comme IGN**"
-dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" pour
+dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" depuis les options du style pour
 - d'une part ressembler aux cartes IGN 1/25000 bleue (meilleure lisibilité de certains éléments au détriment de précisions sur les chemins)
 - d'autre part permettre l'affichage en "sous couche" des cartes IGN fournie en "live" ou préalablement enregistrées sans perturber la lisibilité.
 
