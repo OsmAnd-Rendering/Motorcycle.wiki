@@ -36,7 +36,7 @@ les **chemins** sont :
 
 ![screen_jour](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/7507a2b3-e8d5-49c4-8c2b-373c0da46604)
 
-- un switch "**cacher chemin sans info**" permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
+- un switch "**cacher chemin sans info**" dans les options du style permet de basculer les chemins sans précisions dans OSM en trait continu, les pistes restent en marron et les sentiers en noir.
 
 # mode "**comme IGN**"
 dans les 3 profils il est possible de basculer l'affichage dans un mode "**comme IGN**" pour
