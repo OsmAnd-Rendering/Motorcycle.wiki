@@ -113,3 +113,6 @@ il interdit comme le **gros_trail**
 - interdit les difficulté VTT et pédestre trop élevées pour une moto de 100 kg<br>
 <i>points noirs sur les sentiers</i>
 - prends tous les sentiers y compris footway sauf formellement indiqué "access=no ou private"
+
+- - -
+[Prev](DocSearchGoogle) (Geosearch) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Create and edit multi-point data)) [Next](DocGisItemsEditMultiple)
