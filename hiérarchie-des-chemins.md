@@ -18,18 +18,18 @@ et dans chacun des 3 routages**
 ![carrossable_1](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/0c863588-7942-45c4-8bd9-af145623d93a) | ![carrossable_1_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/9bba0dcb-eca9-4988-9374-194a27186688) |
 
 ce sont les tags **OpenStreetMap** que le routage "**gros_trail**" va utiliser en priorité pour vous faire passer
-- "surface" "unhewn_cobblestone"
-- "surface" "paved"
-- "surface" "paving_stones"
-- "surface" "compacted"
-- "surface" "metal"
-- "surface" "chipseal"
-- "surface" "wood"
-- "surface" "fine_gravel"
-- "surface" "asphalt"
-- "surface" "concrete"
-- "tracktype" "grade2"
-- "tracktype" "grade1"
+> - "surface" "unhewn_cobblestone"
+> - "surface" "paved"
+> - "surface" "paving_stones"
+> - "surface" "compacted"
+> - "surface" "metal"
+> - "surface" "chipseal"
+> - "surface" "wood"
+> - "surface" "fine_gravel"
+> - "surface" "asphalt"
+> - "surface" "concrete"
+> - "tracktype" "grade2"
+> - "tracktype" "grade1"
 
 ## chemins "faciles mais moins porteur" marrons pointillés 
 | chemins carrossables grossier | chemins carrossables grossier nuit |
@@ -37,11 +37,11 @@ ce sont les tags **OpenStreetMap** que le routage "**gros_trail**" va utiliser e
 |![carrossable_2](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/83eba31e-db4c-442b-9540-064d308a9b1d)|![carrossable_2_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/bf98f340-e2c6-429a-87eb-a37b45a39fbb)|
 
 chemins considérés comme praticables par le routage "**gros_trail**" avec une priorité plus faible
-- "surface" "rock"
-- "surface" "gravel"
-- "surface" "pebblestone"
-- "surface" "cobblestone"
-- "tracktype" "grade3"
+> - "surface" "rock"
+> - "surface" "gravel"
+> - "surface" "pebblestone"
+> - "surface" "cobblestone"
+> - "tracktype" "grade3"
 
 ## chemins "**selon météo**" en vert continu
 | chemins terre | chemins terre nuit |
@@ -49,7 +49,7 @@ chemins considérés comme praticables par le routage "**gros_trail**" avec une 
 |![chemin_terre](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/2524cce5-903a-4b98-ad6d-70e3ba6431e4)|![chemin_terre_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/a650feca-cdb1-4271-a346-9c68dffc2700)|
 
 chemins qui peuvent être compliqués à rouler avec un "gros_trail" quand les conditions météo sont mauvaises
-- "tracktype" "grade4"
+> - "tracktype" "grade4"
 
 ## chemins "sol nu"" en vert pointillé
 |chemins d'exploitation <br>ou sans précisions| chemins d'exploitation nuit |
@@ -58,17 +58,17 @@ chemins qui peuvent être compliqués à rouler avec un "gros_trail" quand les c
 
 chemins sans apport de matériaux, tracés à même le sol<br>
 selon la région et la période de l'année ils peuvent être plus ou moins praticables avec une moto lourde en pneus routiers.
-- "ford" "yes"/>
-- "smoothness" "very_horrible"/>
-- "smoothness" "horrible"/>
-- "surface" "mud"
-- "surface" "grass"
-- "surface" "sand"
-- "surface" "dirt"
-- "surface" "earth"
-- "surface" "unpaved"
-- "surface" "ground"
-- "tracktype" "grade5"
+> - "ford" "yes"/>
+> - "smoothness" "very_horrible"/>
+> - "smoothness" "horrible"/>
+> - "surface" "mud"
+> - "surface" "grass"
+> - "surface" "sand"
+> - "surface" "dirt"
+> - "surface" "earth"
+> - "surface" "unpaved"
+> - "surface" "ground"
+> - "tracktype" "grade5"
 
 ## les chemins "non précisé"
 |chemins d'exploitation <br>ou sans précisions| chemins d'exploitation nuit |
