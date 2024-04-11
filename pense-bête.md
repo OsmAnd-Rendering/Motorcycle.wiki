@@ -13,6 +13,8 @@ Some of these words <ins>will be underlined</ins>.
 
 :x:
 
+<font color="red">This text is red!</font>
+
 ## engine_v1 false = OpenGL
 mise en oeuvre
 
