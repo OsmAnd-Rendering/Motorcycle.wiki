@@ -48,7 +48,7 @@ chemins considérés comme praticables par le routage "**gros_trail**" avec une 
 | :-------------: | :-------------: | 
 |![chemin_terre](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/2524cce5-903a-4b98-ad6d-70e3ba6431e4)|![chemin_terre_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/a650feca-cdb1-4271-a346-9c68dffc2700)|
 
-chemins qui peuvent être compliqués à rouler avec un "gros_trail" quand les conditions météo sont mauvaises
+chemins qui peuvent être compliqués à rouler avec un "**gros_trail**" quand les conditions météo sont mauvaises
 > - "tracktype" "grade4"
 
 ## chemins "sol nu"" en vert pointillé
@@ -56,8 +56,9 @@ chemins qui peuvent être compliqués à rouler avec un "gros_trail" quand les c
 | :-------------: | :-------------: | 
 |![chemin_exploit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/f5cd6505-8aee-4115-863e-1958a86ac67f)|![chemin_exploit_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/e2183c0d-f064-4e79-a928-f0f00988c2c3)|
 
-chemins sans apport de matériaux, tracés à même le sol<br>
-selon la région et la période de l'année ils peuvent être plus ou moins praticables avec une moto lourde en pneus routiers.
+chemins sans apport de matériaux, tracés à même le sol
+
+:warning: *selon la région et la période de l'année ils peuvent être plus ou moins praticables avec une moto lourde en pneus routiers.*
 > - "ford" "yes"/>
 > - "smoothness" "very_horrible"/>
 > - "smoothness" "horrible"/>
@@ -75,8 +76,9 @@ selon la région et la période de l'année ils peuvent être plus ou moins prat
 | :-------------: | :-------------: | 
 |![chemin_exploit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/f5cd6505-8aee-4115-863e-1958a86ac67f)|![chemin_exploit_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/e2183c0d-f064-4e79-a928-f0f00988c2c3)|
 
-ce sont les "track" OpenStreetMap qui n'ont aucun des tags précédents<br>
-que j'ai décidé de réduire le plus possible dans le routage "**gros_trail**" pour des raisons de sécurité
+ce sont les "track" OpenStreetMap qui n'ont aucun des tags précédents
+
+:warning: *leur utilisation est la plus réduite possible avec le routage "**gros_trail**" pour des raisons de sécurité*
 
 # routage
 comment les routages des 3 "catégories" de motos utilisent ces classes de chemins
