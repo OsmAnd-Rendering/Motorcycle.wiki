@@ -9,7 +9,7 @@ un **chemin** peut être précisé de plusieurs manières
 # les 5 catégories de chemins
 qui vont de "**utilisable en moto lourde sans pneus vraiment adaptés**" à "**uniquement avec une moto relativement légère aux pneus adaptés**", la cinquième est juste les chemins génériques sans renseignements particulier dans OpenStreetMap.
 
-**ces catégories sont utilisées pour représenter visuellement les chemins dans le style d'affichage
+:bulb: **ces catégories sont utilisées pour représenter visuellement les chemins dans le style d'affichage
 et dans chacun des 3 routages**
 
 ## chemins "faciles" en marron
