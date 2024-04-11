@@ -6,11 +6,11 @@ un **chemin** peut être précisé de plusieurs manières
 
 > - le matériau de sa surface "**surface**" pour osm qui va du goudron au sol nu en passant par de nombreux autres **[voir le wiki OpenStreetMap ici](https://wiki.openstreetmap.org/wiki/FR:Key:surface)**
 
-# les 4 catégories de chemins 
+# les 5 catégories de chemins
 qui vont de "**utilisable en moto lourde sans pneus vraiment adaptés**" à "**uniquement avec une moto relativement légère aux pneus adaptés**", la cinquième est juste les chemins génériques sans renseignements particulier dans OpenStreetMap.
 
-ces catégories sont utilisées pour représenter visuellement les chemins dans le style d'affichage
-et dans chacun des 3 routages
+**ces catégories sont utilisées pour représenter visuellement les chemins dans le style d'affichage
+et dans chacun des 3 routages**
 
 ## chemins "faciles" en marron
 | chemins carrossables | chemins carrossables nuit |
@@ -21,6 +21,7 @@ ce sont les tags **OpenStreetMap** que le routage "**gros_trail**" va utiliser e
 - "surface" "unhewn_cobblestone"
 - "surface" "paved"
 - "surface" "paving_stones"
+- "surface" "compacted"
 - "surface" "metal"
 - "surface" "chipseal"
 - "surface" "wood"
@@ -37,7 +38,6 @@ ce sont les tags **OpenStreetMap** que le routage "**gros_trail**" va utiliser e
 
 chemins considérés comme praticables par le routage "**gros_trail**" avec une priorité plus faible
 - "surface" "rock"
-- "surface" "compacted"
 - "surface" "gravel"
 - "surface" "pebblestone"
 - "surface" "cobblestone"
