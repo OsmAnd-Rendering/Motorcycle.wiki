@@ -1,6 +1,6 @@
 **dans OpenStreetMap les sentiers (path pour Osm) peuvent être décrit par au moins 2 échelles de difficulté**
 > - VTT sur 6 niveaux, c'est le tag **mtb:scale** **[détaillé ici dans le wiki Osm](https://wiki.openstreetmap.org/wiki/FR:Key:mtb:scale)**
-
+>
 > - pédestre (randonnée), c'est le tag **sac_scale** **[détaillé ici dans le wiki Osm](https://wiki.openstreetmap.org/wiki/FR:Key:sac_scale)**
 
 # sentier "facile" points verts
