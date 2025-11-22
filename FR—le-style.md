@@ -17,8 +17,10 @@ ces 3 profils sont nécessaires pour utiliser les 3 routages différents fournis
 | **en cas de carte arrière plan** | ajoute un sous lignage aux chemins pour mieux les voir par dessus des photos |
 | **cacher difficulté** | masque l'affichage des points colorés sur la carte |
 | **comme IGN** | permet d'aligner la représentation des chemins sur celle de l' IGN lorsque les cartes sont en arrière plan |
-| **Accès restreints** | désactive l'affichage des interdictions et reserve/parc national |
+| **masque les restrictions d'accès FR** | enlève le calque rouge sur les zones protégées |
+| **show all protected boundaries** | ajoute un calque rouge sur toutes les zones protégées |
 | **niveau de gris** | jeu de couleur alternatif pour la couverture végétale |
+| **couleur piste** | passe les chemins marrons en violet |
 | **cacher commentaire** | masque les commentaires OpenStreetMap des chemins sur la carte |
 
 
