@@ -10,6 +10,7 @@ ces 3 profils sont nécessaires pour utiliser les 3 routages différents fournis
 
 | option |  |
 | :----------- | :--- |
+| **chemin_zoom** | affiche les chemins/sentiers jusqu'au niveau 11 (si besoin pour grand écran) |
 | **cacher balisage** | enlève l'affichage des balisages à l'écran (surlignage et icône) |
 | **cacher chemin sans info** | passe les chemins sans précisions OpenStreetMap en trait continu |
 | **moins détaillé** | bascule vers le mode routier |
