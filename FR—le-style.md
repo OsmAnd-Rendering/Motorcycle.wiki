@@ -88,12 +88,12 @@ de la même façon vous pouvez modifier les couleurs des chemins (et interdictio
 ## modification couleurs chemins
 - ouvrez le fichier (chemin variable selon votre installation personnelle) /net.osmand (ou osmand+ ou osmand~ selon votre version)/files/rendering/enduro.render.xml
 
-- aller à la ligne 201 du fichier<br>
+- aller à la ligne 253 du fichier<br>
 ![modif_couleur](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/94f9d64a-6dc6-42ba-b5fd-a7ca274f1a3c)
 
 - changez 
 
-attrColorValue="#996600" ou #996600 est en RVB hexadecimal pour la couleur principale
+attrColorValue="#996600" qui est exprimée en RVB hexadecimal pour la couleur principale
 
 et changez éventuellement la couleur lorsqu'une option est activée (ici **"arriereplan" "nightmode" "ign"**)
 
