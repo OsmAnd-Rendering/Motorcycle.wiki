@@ -81,15 +81,14 @@ pour économiser de la batterie avec un écran OLED et obtenir une lecture contr
 ![screen_nuit](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/dd83e9cb-81f5-4a31-96dc-eaaaf8738c1e)
 
 # modification des couleurs
-
 vous pouvez modifier relativement facilement le style pour les couleurs de la végétation sur la carte et créer une option dans le menu "**Paramétrer la carte**" pour l'activer selon votre choix<br>
 de la même façon vous pouvez modifier les couleurs des chemins (et interdictions)
 
 ## modification couleurs chemins
-- ouvrez le fichier (chemin variable selon votre installation personnelle) /net.osmand (ou osmand+ ou osmand~ selon votre version)/files/rendering/enduro.render.xml
+- ouvrez le fichier <i>(chemin variable selon votre installation personnelle)</i> /net.osmand <i>(ou osmand+ ou osmand~ selon votre version)</i>/files/rendering/enduro.render.xml
 
 - aller à la ligne 253 du fichier<br>
-![modif_couleur](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/94f9d64a-6dc6-42ba-b5fd-a7ca274f1a3c)
+<img width="694" height="255" alt="couleur_chemin" src="https://github.com/user-attachments/assets/eba2ad85-fd0d-44b0-b007-4fe72fe2aa4c" />
 
 - changez 
 
@@ -99,14 +98,14 @@ et changez éventuellement la couleur lorsqu'une option est activée (ici **"arr
 
 ###### <i>la couleur sera mise à jour partout ou elle est utilisée dans le reste du code (principe de la variable)</i>
 
-## modifier la couverture sol et une option associée
-- commencez par créer votre option (comme l'option "**mode gris**") en copiant la ligne 16 du fichier juste en dessous et en renommant les champs **"attr" "name" "description"** comme souhaité
+## modifier la couverture sol et ajouter une option associée
+- commencez par créer votre option (comme l'option "**mode gris**") en copiant la ligne 19 du fichier juste en dessous et en renommant les champs **"attr" "name" "description"** comme souhaité
 
 `<renderingProperty attr="gris" name="niveaux de gris" description="niveaux de gris" type="boolean" possibleValues="" category="enduro"/>`
 
-- retournez ligne 256
+- retournez ligne 296 pour la couleur des forêts
 - copiez la ligne <case gris="true" attrColorValue="#cfd6cf"/> et collez là au dessus
-- renommez "gris" avec le nom que vous avez défini
+- renommez "gris" avec le nom que vous avez défini pour votre option
 - modifiez la couleur #RRVVBB
 - recommencez l'opération pour les couleurs suivantes.
 - sauvegardez votre fichier
