@@ -6,26 +6,26 @@ ces 3 profils sont nécessaires pour utiliser les 3 routages différents fournis
 - leurs options proviennent du fichier de style et du fichier de routage qui leur est affecté
 - les options du style sont regroupées à la fin de l'onglet "**Paramétrer la carte**" dans le sous menu "**Autres caractéristiques de la carte**"
 
-![menu2](https://github.com/OsmAnd-Rendering/Motorcycle/assets/83398215/a1f51c78-b1eb-49d5-bb36-0f792f85265e)
+<img width="347" height="1014" alt="options_enduro" src="https://github.com/user-attachments/assets/8e509a3a-7649-4fb5-b5bd-b2ec9cb9c601" />
 
-| option |  |
+|||
 | :----------- | :--- |
-| **chemin_zoom** | affiche les chemins/sentiers jusqu'au niveau 11 (si besoin pour grand écran) |
-| **cacher balisage** | enlève l'affichage des balisages à l'écran (surlignage et icône) |
+| **for iOS** | compatibilité avec iOS (réduit certains détails) |
 | **cacher chemin sans info** | passe les chemins sans précisions OpenStreetMap en trait continu |
-| **moins détaillé** | bascule vers le mode routier |
-| **en cas de carte arrière plan** | ajoute un sous lignage aux chemins pour mieux les voir par dessus des photos |
+| **cacher balisage** | enlève l'affichage des balisages à l'écran (surlignage et icône) |
 | **cacher difficulté** | masque l'affichage des points colorés sur la carte |
-| **comme IGN** | permet d'aligner la représentation des chemins sur celle de l' IGN lorsque les cartes sont en arrière plan |
-| **masque les restrictions d'accès FR** | enlève le calque rouge sur les zones protégées |
+| **masque les restrictions d'accès FR** | enlève le calque rouge sur les zones protégées || **moins détaillé** | bascule vers le mode routier |
 | **show all protected boundaries** | ajoute un calque rouge sur toutes les zones protégées |
+| **cacher commentaire** | masque les commentaires OpenStreetMap des chemins sur la carte |
+| **Moins détaillé** | pour un usage routier (réduit détails chemins) |
+| **en cas de carte arrière plan** | ajoute un sous lignage aux chemins pour mieux les voir par dessus des photos |
+| **comme IGN** | permet d'aligner la représentation des chemins sur celle de l' IGN lorsque les cartes sont en arrière plan |
 | **niveau de gris** | jeu de couleur alternatif pour la couverture végétale |
 | **couleur piste** | passe les chemins marrons en violet |
-| **cacher commentaire** | masque les commentaires OpenStreetMap des chemins sur la carte |
-
+| **chemin_zoom** | affiche les chemins/sentiers jusqu'au niveau 11 (si besoin pour grand écran) |
 
 Si les options apparaissent "en vrac" dans le menu, <br>
-aller dans "**Configurer le profil**" > "**Personnalisation de l'interface utilisateur**" > "**Paramétrer la carte**" et tout en bas "**Rétablir les paramètres par défaut**" vous permettra de retrouver un menu bien rangé dans lequel vous pouvez replier les sous catégories.
+aller dans "**Configurer le profil**" > "**Personnalisation UI**" > "**Configurer la carte**" et tout en bas "**Rétablir les paramètres par défaut**" vous permettra de retrouver un menu bien rangé dans lequel vous pouvez replier les sous catégories.
 
 ### le style mets en avant les chemins / sentiers tel que défini ci-dessous <br>
 **[les chemins](https://github.com/OsmAnd-Rendering/Motorcycle/wiki/hi%C3%A9rarchie-des-chemins)**<br>
